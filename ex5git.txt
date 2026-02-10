@@ -1,0 +1,814 @@
+Script started on 2026-02-10 11:30:44-05:00 [TERM="xterm-256color" TTY="/dev/pts/1" COLUMNS="120" LINES="30"]
+]0;sysadmin@hpc-csc415-server17:~/vm-csc415/exercise5[?2004h(base) [sysadmin@hpc-csc415-server17 exercise5]$ vi second_file.txt[1Pfirst_file.txtsecond_file.txt[1Pthird_file.txtsecond_file.txt[3@touch[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[8Pvi ex5git.txtls[Kcd exercise5vm-csc415ls[Kscript ex5git.txt[6Pls -la .gitcd exercise5vm-csc415[1Pls -la .gitgit commit -m "Second commit"[Kadd first_file.txt[12Pcommitadd first_file.txtlog --grep="Bugfix"[2PInit"clear[Kgit log --author="System"until=2019-01-01since=2019-01-01n 5[Khelp log[5Plogcommit -m "Initial commit"add .[Kcat .git/config[3Pls -la  .git[Kgit initvi first_file.txt[5Pcd exercise5vm-csc415script ex5git.txt[5Pcd exercise5[3@mkdir[C[C[C[C[C[C[C[C[C[C[3Pcd vm-csc415[3@mkdir[C[C[C[C[C[C[C[C[C[Cvi first_file.txt[3@touch[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[8Pcd exercise5vm-csc415vi .bash_profilebash[Kls[Kmv test.txt notatest.txtls[Kcd test[9@p test.txt[C[C[C[C[C[2Ptouch test.txtls[Kpwdmkdir test[6Pexitcd student1[9@sudo passw[C[C[C[C[C[C[C[C[C[Ccd[Krails server --binding=10.18.6.17clear[Kip addr showls[Kcd ../..vi development.rbcd config/environments[8Prake db:create[7Pcd demo[7@rails new[C[C[C[C[Ccd[Kwhich postgrescd[Krails new demo[7Pcd[C[C[C[C[Crake db:createcd config/environments[5Pvi development.rb[9Pcd ../..ls[Kip addr show[7Pclearrails server --binding=10.18.6.17cd[Ksudo passwd student1[9Pc[C[C[C[C[C[C[C[C[C[C[7Pexitmkdir testpwd[K[1Plstouch test.txtcp test.txt test[9Pd[C[C[C[C[Cls[Kmv test.txt notatest.txtls[Kvi bash.bash_profile[4Pcd vm-csc415exercise5touch first_file.txt[3Pvi[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[2Pmkdir vm-csc415[3Pcd[C[C[C[C[C[C[C[C[C[Cmkdir exercise5[3Pcd[C[C[C[C[C[C[C[C[C[Cscript ex5git.txt[5Pcd vm-csc415exercise5vi first_file.txt[5Pcd exercise5vm-csc415script ex5git.txt[5Pcd vm-csc415exercise5vi first_file.txt[9Pgit init[2Pls -lagit init
+[?2004lReinitialized existing Git repository in /home/sysadmin/vm-csc415/exercise5/.git/
+]0;sysadmin@hpc-csc415-server17:~/vm-csc415/exercise5[?2004h(base) [sysadmin@hpc-csc415-server17 exercise5]$ git initvi second_file.txt[1Pfirst_file.txtsecond_file.txt[1Pthird_file.txtsecond_file.txt[3@touch[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[8Pvi ex5git.txtls[Kcd exercise5vm-csc415ls[Kscript ex5git.txt[6Pls -la .gitcd exercise5vm-csc415[1Pls -la .gitgit commit -m "Second commit"[Kadd first_file.txt[12Pcommitadd first_file.txtlog --grep="Bugfix"[2PInit"clear[Kgit log --author="System"until=2019-01-01since=2019-01-01n 5[Khelp log[5Plogcommit -m "Initial commit"add .[Kcat .git/config[3Pls -la  .git[Kgit initvi first_file.txt[5Pcd exercise5vm-csc415script ex5git.txt[5Pcd exercise5[3@mkdir[C[C[C[C[C[C[C[C[C[C[3Pcd vm-csc415[3@mkdir[C[C[C[C[C[C[C[C[C[Cvi first_file.txt[3@touch[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[8Pcd exercise5vm-csc415vi .bash_profilebash[Kls[Kmv test.txt notatest.txtls[Kcd test[9@p test.txt[C[C[C[C[C[2Ptouch test.txtls[Kpwdmkdir test[6Pexitcd student1[9@sudo passw[C[C[C[C[C[C[C[C[C[C[9Pc[C[C[C[C[C[C[C[C[C[C[7Pexitmkdir testpwd[K[1Plstouch test.txtcp test.txt test[9Pd[C[C[C[C[Cls[Kmv test.txt notatest.txtls[Kvi bash.bash_profile[4Pcd vm-csc415exercise5touch first_file.txt[3Pvi[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[2Pmkdir vm-csc415[3Pcd[C[C[C[C[C[C[C[C[C[Cmkdir exercise5[3Pcd[C[C[C[C[C[C[C[C[C[Cscript ex5git.txt[5Pcd vm-csc415exercise5vi first_file.txt[9Pgit init[2Pls -la  .gitcat .git/config[6Pgit add .commit -m "Initial commit"log[Khelp loglog -n 5-since=2019-01-01until=2019-01-01[1Pauthor="System"clear[Kgit log --grep="Init"Bugfix"[1Padd first_file.txt[12Pcommitadd first_file.txt[12Pcommit -m "Second commit"[18Pls -la .gitcd vm-csc415exercise5[1Pls -la .gitscript ex5git.txtls[Kcd vm-csc415exercise5ls[Kvi ex5git.txttouch second_file.txt[3Pvi[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[1Pthird_file.txtsecond_file.txt[1Pfirst_file.txtsecond_file.txt[10Pgit init[K[K(base) [sysadmin@hpc-csc415-server17 exercise5]$ git initvi second_file.txt[1Pfirst_file.txtsecond_file.txt[1Pthird_file.txtsecond_file.txt[3@touch[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[8Pvi ex5git.txtls[Kcd exercise5vm-csc415ls[Kcd vm-csc415exercise5vm-csc415ls[Kscript ex5git.txt[6Pls -la .gitcd exercise5vm-csc415[1Pls -la .gitgit commit -m "Second commit"[Kadd first_file.txt[12Pcommitadd first_file.txtlog --grep="Bugfix"[2PInit"clear[Kgit log --author="System"until=2019-01-01since=2019-01-01n 5[Khelp log[5Plogcommit -m "Initial commit"add .[Kcat .git/config[3Pls -la  .git[Kgit initvi first_file.txt[5Pcd exercise5vi first_file.txt[9Pgit init[2Pls -la
+[?2004ltotal 12
+drwxr-xr-x 3 sysadmin sysadmin   58 Feb 10 11:33 [0m[01;34m.[0m
+drwxr-xr-x 3 sysadmin sysadmin   23 Feb  9 13:46 [01;34m..[0m
+-rw-r--r-- 1 sysadmin sysadmin 8192 Feb 10 11:33 ex5git.txt
+-rw-r--r-- 1 sysadmin sysadmin   23 Feb 10 11:33 first_file.txt
+drwxr-xr-x 8 sysadmin sysadmin  166 Feb 10 11:31 [01;34m.git[0m
+]0;sysadmin@hpc-csc415-server17:~/vm-csc415/exercise5[?2004h(base) [sysadmin@hpc-csc415-server17 exercise5]$ ls -lagit initvi second_file.txt[1Pfirst_file.txtsecond_file.txt[1Pthird_file.txtsecond_file.txt[3@touch[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[8Pvi ex5git.txtls[Kcd exercise5vm-csc415ls[Kscript ex5git.txt[6Pls -la .gitcd exercise5vm-csc415[1Pls -la .gitgit commit -m "Second commit"[Kadd first_file.txt[12Pcommitadd first_file.txtlog --grep="Bugfix"[2PInit"clear[Kgit log --author="System"until=2019-01-01since=2019-01-01n 5[Khelp log[5Plogcommit -m "Initial commit"add .[Kcat .git/config[3Pls -la  .git[Kgit initvi first_file.txt[9Pgit init[2Pls -la  .git
+[?2004ltotal 24
+drwxr-xr-x  8 sysadmin sysadmin  166 Feb 10 11:31 [0m[01;34m.[0m
+drwxr-xr-x  3 sysadmin sysadmin   58 Feb 10 11:33 [01;34m..[0m
+drwxr-xr-x  2 sysadmin sysadmin    6 Feb  9 13:58 [01;34mbranches[0m
+-rw-r--r--  1 sysadmin sysadmin   26 Feb  9 19:38 COMMIT_EDITMSG
+-rw-r--r--  1 sysadmin sysadmin   92 Feb 10 11:31 config
+-rw-r--r--  1 sysadmin sysadmin   73 Feb  9 13:58 description
+-rw-r--r--  1 sysadmin sysadmin   23 Feb  9 13:58 HEAD
+drwxr-xr-x  2 sysadmin sysadmin 4096 Feb  9 13:58 [01;34mhooks[0m
+-rw-r--r--  1 sysadmin sysadmin  366 Feb  9 19:41 index
+drwxr-xr-x  2 sysadmin sysadmin   21 Feb  9 13:58 [01;34minfo[0m
+drwxr-xr-x  3 sysadmin sysadmin   30 Feb  9 14:04 [01;34mlogs[0m
+drwxr-xr-x 18 sysadmin sysadmin  170 Feb  9 19:41 [01;34mobjects[0m
+drwxr-xr-x  4 sysadmin sysadmin   31 Feb  9 13:58 [01;34mrefs[0m
+]0;sysadmin@hpc-csc415-server17:~/vm-csc415/exercise5[?2004h(base) [sysadmin@hpc-csc415-server17 exercise5]$ ls -la  .git[Kgit initvi second_file.txt[1Pfirst_file.txtsecond_file.txt[1Pthird_file.txtsecond_file.txt[3@touch[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[8Pvi ex5git.txtls[Kcd exercise5vm-csc415ls[Kscript ex5git.txt[6Pls -la .gitcd exercise5vm-csc415[1Pls -la .gitgit commit -m "Second commit"[Kadd first_file.txt[12Pcommitadd first_file.txtlog --grep="Bugfix"[2PInit"clear[Kgit log --author="System"until=2019-01-01since=2019-01-01n 5[Khelp log[5Plogcommit -m "Initial commit"add .[Kcat .git/config[3Pls -la  .git[Kgit initvi first_file.txt[5Pcd exercise5vm-csc415script ex5git.txt[5Pcd exercise5[3@mkdir[C[C[C[C[C[C[C[C[C[C[3Pcd vm-csc415[3@mkdir[C[C[C[C[C[C[C[C[C[Cvi first_file.txt[3@touch[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[8Pcd exercise5vm-csc415vi .bash_profilebash[Kls[Kmv test.txt notatest.txtls[Kcd test[9@p test.txt[C[C[C[C[C[2Ptouch test.txtcp test.txt test[9Pd[C[C[C[C[Cls[Kmv test.txt notatest.txtls[Kvi bash.bash_profile[4Pcd vm-csc415exercise5touch first_file.txt[3Pvi[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[2Pmkdir vm-csc415[3Pcd[C[C[C[C[C[C[C[C[C[Cmkdir exercise5[3Pcd[C[C[C[C[C[C[C[C[C[Cscript ex5git.txt[5Pcd vm-csc415exercise5vi first_file.txt[9Pgit init[2Pls -la  .gitcat .git/config
+[?2004l[core]
+	repositoryformatversion = 0
+	filemode = true
+	bare = false
+	logallrefupdates = true
+]0;sysadmin@hpc-csc415-server17:~/vm-csc415/exercise5[?2004h(base) [sysadmin@hpc-csc415-server17 exercise5]$ cat .git/config[3Pls -la  .git[Kgit initvi second_file.txt[1Pfirst_file.txtsecond_file.txt[1Pthird_file.txtsecond_file.txt[3@touch[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[8Pvi ex5git.txtls[Kcd exercise5vm-csc415ls[Kscript ex5git.txt[6Pls -la .gitcd exercise5vm-csc415[1Pls -la .gitgit commit -m "Second commit"[Kadd first_file.txt[12Pcommitadd first_file.txtlog --grep="Bugfix"[2PInit"clear[Kgit log --author="System"until=2019-01-01since=2019-01-01n 5[Khelp log[5Plogcommit -m "Initial commit"add .[Kcat .git/config[3Pls -la  .git[Kgit initvi first_file.txt[5Pcd exercise5vm-csc415script ex5git.txt[5Pcd exercise5script ex5git.txt[5Pcd vm-csc415exercise5vi first_file.txt[9Pgit init[2Pls -la  .gitcat .git/config[6Pgit add .
+[?2004l]0;sysadmin@hpc-csc415-server17:~/vm-csc415/exercise5[?2004h(base) [sysadmin@hpc-csc415-server17 exercise5]$ git add .cat .git/config[3Pls -la  .git[Kgit initvi second_file.txt[1Pfirst_file.txtsecond_file.txt[1Pthird_file.txtsecond_file.txt[3@touch[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[8Pvi ex5git.txtls[Kcd exercise5vm-csc415ls[Kscript ex5git.txt[6Pls -la .gitcd exercise5vm-csc415[1Pls -la .gitgit commit -m "Second commit"[Kadd first_file.txt[12Pcommitadd first_file.txt[12Pcommitadd first_file.txtlog --grep="Bugfix"[2PInit"clear[Kgit log --author="System"until=2019-01-01since=2019-01-01n 5[Khelp log[5Plogcommit -m "Initial commit"add .[Kcat .git/config[3Pls -la  .git[Kgit initvi first_file.txt[5Pcd exercise5vm-csc415script ex5git.txt[5Pcd exercise5script ex5git.txt[5Pcd vm-csc415exercise5vi first_file.txt[9Pgit init[2Pls -la  .gitcat .git/config[6Pgit add .commit -m "Initial commit"
+[?2004l[master 7739669] Initial commit
+ Committer: System Administrator <sysadmin@hpc-csc415-server17.hpc.tcnj.edu>
+Your name and email address were configured automatically based
+on your username and hostname. Please check that they are accurate.
+You can suppress this message by setting them explicitly. Run the
+following command and follow the instructions in your editor to edit
+your configuration file:
+
+    git config --global --edit
+
+After doing this, you may fix the identity used for this commit with:
+
+    git commit --amend --reset-author
+
+ 4 files changed, 27 insertions(+), 3 deletions(-)
+ delete mode 100644 second_file.txt
+ delete mode 100644 third_file.txt
+]0;sysadmin@hpc-csc415-server17:~/vm-csc415/exercise5[?2004h(base) [sysadmin@hpc-csc415-server17 exercise5]$ git commit -m "Initial commit"add .[Kcat .git/config[3Pls -la  .git[Kgit initvi second_file.txt[1Pfirst_file.txtsecond_file.txt[1Pthird_file.txtsecond_file.txt[3@touch[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[8Pvi ex5git.txtls[Kcd exercise5vm-csc415ls[Kscript ex5git.txt[6Pls -la .gitscript ex5git.txt[6Pls -la .gitcd exercise5vm-csc415[1Pls -la .gitgit commit -m "Second commit"[Kadd first_file.txt[12Pcommitadd first_file.txtlog --grep="Bugfix"[2PInit"clear[Kgit log --author="System"until=2019-01-01since=2019-01-01n 5[Khelp log[5Plogcommit -m "Initial commit"add .[Kcommit -m "Initial commit"log[K
+[?2004l[?1h=[33mcommit 7739669fa363e9bbb925e917696e0db449326a1a[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mmaster[m[33m)[m[m
+Author: System Administrator <sysadmin@hpc-csc415-server17.hpc.tcnj.edu>[m
+Date:   Tue Feb 10 11:34:27 2026 -0500[m
+[m
+    Initial commit[m
+[m
+[33mcommit d7391fd08ddc31251b5b8ff77568369d116a0289[m[m
+Author: System Administrator <sysadmin@hpc-csc415-server17.hpc.tcnj.edu>[m
+Date:   Mon Feb 9 19:38:48 2026 -0500[m
+[m
+    Add third file to project[m
+[m
+[33mcommit f44407bdedbe26c50e767aebdb296f31cebe17dd[m[m
+Author: System Administrator <sysadmin@hpc-csc415-server17.hpc.tcnj.edu>[m
+Date:   Mon Feb 9 19:38:08 2026 -0500[m
+[m
+    Add second file to project[m
+[m
+[33mcommit 13a128db6e4dc069d21f6243beb0320912779a35[m[m
+Author: System Administrator <sysadmin@hpc-csc415-server17.hpc.tcnj.edu>[m
+Date:   Mon Feb 9 14:19:36 2026 -0500[m
+[m
+    Second commit[m
+[m
+[33mcommit 2bdfaccfbf9901cd5e90c60bef580a94e3c79269[m[m
+Author: System Administrator <sysadmin@hpc-csc415-server17.hpc.tcnj.edu>[m
+Date:   Mon Feb 9 14:04:28 2026 -0500[m
+[m
+    Initial commit[m
+[K[?1l>]0;sysadmin@hpc-csc415-server17:~/vm-csc415/exercise5[?2004h(base) [sysadmin@hpc-csc415-server17 exercise5]$ git logcommit -m "Initial commit"add .[Kcat .git/config[3Pls -la  .git[Kgit initvi second_file.txt[1Pfirst_file.txtsecond_file.txt[1Pthird_file.txtsecond_file.txt[3@touch[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[8Pvi ex5git.txtls[Kcd exercise5vm-csc415ls[Kscript ex5git.txt[6Pls -la .gitcd exercise5vm-csc415[1Pls -la .gitgit commit -m "Second commit"[Kadd first_file.txt[12Pcommitadd first_file.txtlog --grep="Bugfix"[2PInit"clear[Kgit log --grep="Init"Bugfix"[2PInit"clear[Kgit log --author="System"until=2019-01-01since=2019-01-01n 5[Khelp log[5Plogcommit -m "Initial commit"log[Khelp loglog -n 5
+[?2004l[?1h=[33mcommit 7739669fa363e9bbb925e917696e0db449326a1a[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mmaster[m[33m)[m[m
+Author: System Administrator <sysadmin@hpc-csc415-server17.hpc.tcnj.edu>[m
+Date:   Tue Feb 10 11:34:27 2026 -0500[m
+[m
+    Initial commit[m
+[m
+[33mcommit d7391fd08ddc31251b5b8ff77568369d116a0289[m[m
+Author: System Administrator <sysadmin@hpc-csc415-server17.hpc.tcnj.edu>[m
+Date:   Mon Feb 9 19:38:48 2026 -0500[m
+[m
+    Add third file to project[m
+[m
+[33mcommit f44407bdedbe26c50e767aebdb296f31cebe17dd[m[m
+Author: System Administrator <sysadmin@hpc-csc415-server17.hpc.tcnj.edu>[m
+Date:   Mon Feb 9 19:38:08 2026 -0500[m
+[m
+    Add second file to project[m
+[m
+[33mcommit 13a128db6e4dc069d21f6243beb0320912779a35[m[m
+Author: System Administrator <sysadmin@hpc-csc415-server17.hpc.tcnj.edu>[m
+Date:   Mon Feb 9 14:19:36 2026 -0500[m
+[m
+    Second commit[m
+[m
+[33mcommit 2bdfaccfbf9901cd5e90c60bef580a94e3c79269[m[m
+Author: System Administrator <sysadmin@hpc-csc415-server17.hpc.tcnj.edu>[m
+Date:   Mon Feb 9 14:04:28 2026 -0500[m
+[m
+    Initial commit[m
+[K[?1l>]0;sysadmin@hpc-csc415-server17:~/vm-csc415/exercise5[?2004h(base) [sysadmin@hpc-csc415-server17 exercise5]$ git log -n 5[Kcommit -m "Initial commit"add .[Kcat .git/config[3Pls -la  .git[Kgit initvi second_file.txt[1Pfirst_file.txtsecond_file.txt[1Pthird_file.txtsecond_file.txt[3@touch[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[8Pvi ex5git.txtls[Kcd exercise5vm-csc415ls[Kscript ex5git.txt[6Pls -la .gitcd exercise5vm-csc415[1Pls -la .gitgit commit -m "Second commit"[Kadd first_file.txt[12Pcommitadd first_file.txtlog --grep="Bugfix"[2PInit"clear[Kgit log --author="System"until=2019-01-01since=2019-01-01n 5[K-since=2019-01-01
+[?2004l[?1h=[33mcommit 7739669fa363e9bbb925e917696e0db449326a1a[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mmaster[m[33m)[m[m
+Author: System Administrator <sysadmin@hpc-csc415-server17.hpc.tcnj.edu>[m
+Date:   Tue Feb 10 11:34:27 2026 -0500[m
+[m
+    Initial commit[m
+[m
+[33mcommit d7391fd08ddc31251b5b8ff77568369d116a0289[m[m
+Author: System Administrator <sysadmin@hpc-csc415-server17.hpc.tcnj.edu>[m
+Date:   Mon Feb 9 19:38:48 2026 -0500[m
+[m
+    Add third file to project[m
+[m
+[33mcommit f44407bdedbe26c50e767aebdb296f31cebe17dd[m[m
+Author: System Administrator <sysadmin@hpc-csc415-server17.hpc.tcnj.edu>[m
+Date:   Mon Feb 9 19:38:08 2026 -0500[m
+[m
+    Add second file to project[m
+[m
+[33mcommit 13a128db6e4dc069d21f6243beb0320912779a35[m[m
+Author: System Administrator <sysadmin@hpc-csc415-server17.hpc.tcnj.edu>[m
+Date:   Mon Feb 9 14:19:36 2026 -0500[m
+[m
+    Second commit[m
+[m
+[33mcommit 2bdfaccfbf9901cd5e90c60bef580a94e3c79269[m[m
+Author: System Administrator <sysadmin@hpc-csc415-server17.hpc.tcnj.edu>[m
+Date:   Mon Feb 9 14:04:28 2026 -0500[m
+[m
+    Initial commit[m
+[K[?1l>]0;sysadmin@hpc-csc415-server17:~/vm-csc415/exercise5[?2004h(base) [sysadmin@hpc-csc415-server17 exercise5]$ git log --since=2019-01-01n 5[K[Kcommit -m "Initial commit"add .[Kcat .git/config[3Pls -la  .git[Kgit initvi second_file.txt[1Pfirst_file.txtsecond_file.txt[1Pthird_file.txtsecond_file.txt[3@touch[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[8Pvi ex5git.txtls[Kcd exercise5vm-csc415ls[Kscript ex5git.txt[6Pls -la .gitcd exercise5vm-csc415[1Pls -la .gitgit commit -m "Second commit"[Kadd first_file.txt[12Pcommitadd first_file.txtlog --grep="Bugfix"[2PInit"clear[Kgit log --author="System"until=2019-01-01since=2019-01-01n 5[K-since=2019-01-01until=2019-01-01
+[?2004l[?1h=[K[?1l>]0;sysadmin@hpc-csc415-server17:~/vm-csc415/exercise5[?2004h(base) [sysadmin@hpc-csc415-server17 exercise5]$ git log --until=2019-01-01since=2019-01-01n 5[K[Kcommit -m "Initial commit"add .[Kcat .git/config[3Pls -la  .git[Kgit initvi second_file.txt[1Pfirst_file.txtsecond_file.txt[1Pthird_file.txtsecond_file.txt[3@touch[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[8Pvi ex5git.txtls[Kcd exercise5vm-csc415ls[Kscript ex5git.txt[6Pls -la .gitcd exercise5vm-csc415[1Pls -la .gitgit commit -m "Second commit"[Kadd first_file.txt[12Pcommitadd first_file.txtlog --grep="Bugfix"[2PInit"clear[Kgit log --grep="Init"clear[K
+[?2004l[H[2J[3J]0;sysadmin@hpc-csc415-server17:~/vm-csc415/exercise5[?2004h(base) [sysadmin@hpc-csc415-server17 exercise5]$ cleargit log --until=2019-01-01since=2019-01-01n 5[K[Kcommit -m "Initial commit"add .[Kcat .git/config[3Pls -la  .git[Kgit initvi second_file.txt[1Pfirst_file.txtsecond_file.txt[1Pthird_file.txtsecond_file.txt[3@touch[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[8Pvi ex5git.txtls[Kcd exercise5vm-csc415ls[Kscript ex5git.txt[6Pls -la .gitcd exercise5vm-csc415[1Pls -la .gitgit commit -m "Second commit"[Kadd first_file.txt[12Pcommitadd first_file.txtlog --grep="Bugfix"[2PInit"clear[Kgit log --grep="Init"
+[?2004l[?1h=[33mcommit 7739669fa363e9bbb925e917696e0db449326a1a[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mmaster[m[33m)[m[m
+Author: System Administrator <sysadmin@hpc-csc415-server17.hpc.tcnj.edu>[m
+Date:   Tue Feb 10 11:34:27 2026 -0500[m
+[m
+    [1;31mInit[mial commit[m
+[m
+[33mcommit 2bdfaccfbf9901cd5e90c60bef580a94e3c79269[m[m
+Author: System Administrator <sysadmin@hpc-csc415-server17.hpc.tcnj.edu>[m
+Date:   Mon Feb 9 14:04:28 2026 -0500[m
+[m
+    [1;31mInit[mial commit[m
+[K[?1l>]0;sysadmin@hpc-csc415-server17:~/vm-csc415/exercise5[?2004h(base) [sysadmin@hpc-csc415-server17 exercise5]$ git log --grep="Init"clear[Kgit log --until=2019-01-01since=2019-01-01n 5[K[Kcommit -m "Initial commit"add .[Kcat .git/config[3Pls -la  .git[Kgit initvi second_file.txt[1Pfirst_file.txtsecond_file.txt[1Pthird_file.txtsecond_file.txt[3@touch[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[8Pvi ex5git.txtls[Kcd exercise5vm-csc415ls[Kscript ex5git.txt[6Pls -la .gitcd exercise5vm-csc415[1Pls -la .gitgit commit -m "Second commit"[Kadd first_file.txt[12Pcommitadd first_file.txtlog --grep="Bugfix"[1Padd first_file.txt[12Pcommitadd first_file.txt[12Pcommit -m "Second commit"[Kadd first_file.txt
+[?2004l]0;sysadmin@hpc-csc415-server17:~/vm-csc415/exercise5[?2004h(base) [sysadmin@hpc-csc415-server17 exercise5]$ git add first_file.txt[1Plog --grep="Init"clear[Kgit log --until=2019-01-01since=2019-01-01n 5[K[Kcommit -m "Initial commit"add .[Kcommit -m "Initial commit"add .[Kcat .git/config[3Pls -la  .git[Kgit initvi second_file.txt[1Pfirst_file.txtsecond_file.txt[1Pthird_file.txtsecond_file.txt[3@touch[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[8Pvi ex5git.txtls[Kcd exercise5vm-csc415ls[Kscript ex5git.txt[6Pls -la .gitcd exercise5vm-csc415[1Pls -la .gitgit commit -m "Second commit"[K -m "Second commit"
+[?2004l[master 40f060b] Second commit
+ Committer: System Administrator <sysadmin@hpc-csc415-server17.hpc.tcnj.edu>
+Your name and email address were configured automatically based
+on your username and hostname. Please check that they are accurate.
+You can suppress this message by setting them explicitly. Run the
+following command and follow the instructions in your editor to edit
+your configuration file:
+
+    git config --global --edit
+
+After doing this, you may fix the identity used for this commit with:
+
+    git commit --amend --reset-author
+
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+]0;sysadmin@hpc-csc415-server17:~/vm-csc415/exercise5[?2004h(base) [sysadmin@hpc-csc415-server17 exercise5]$ git commit -m "Second commit"[7Padd first_file.txt[1Plog --grep="Init"clear[Kgit log --until=2019-01-01since=2019-01-01n 5[K[Kcommit -m "Initial commit"add .[Kcat .git/config[3Pls -la  .git[Kgit initvi second_file.txt[1Pfirst_file.txtsecond_file.txt[1Pthird_file.txtsecond_file.txt[3@touch[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[8Pvi ex5git.txtls[Kcd exercise5vm-csc415ls[Kscript ex5git.txt[6Pls -la .gitcd exercise5vm-csc415[1Pls -la .gitcd vm-csc415exercise5vm-csc415[1Pls -la .gitgit commit -m "Second commit"[Kadd first_file.txt[12Pcommitadd first_file.txt[12Pcommit -m "Second commit"[18Pls -la .gitgit commit -m "Second commit"[18Pls -la .gitcd vm-csc415exercise5[1Pls -la .gitscript ex5git.txtls[Kcd vm-csc415exercise5ls[Kvi ex5git.txttouch second_file.txt[8Pvi ex5git.txttouch second_file.txt[3Pvi[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[3@touch[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[3Pvi[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[1Pthird_file.txtsecond_file.txt[1Pthird_file.txtsecond_file.txt[1Pfirst_file.txtsecond_file.txt[10Pgit init[2Pls -la  .gitcat .git/config[6Pgit add .commit -m "Initial commit"log[K -n 5-since=2019-01-01until=2019-01-01clear[Kgit log --grep="Init"add first_file.txtcommit -m "Second commit"[Kgit commit -m "Second commit"[7Padd first_file.txt[1Plog --grep="Init"clear[Kgit log --until=2019-01-01clear[Kgit log --grep="Init"add first_file.txtcommit -m "Second commit"[Kgit add second_file.txt
+[?2004l]0;sysadmin@hpc-csc415-server17:~/vm-csc415/exercise5[?2004h(base) [sysadmin@hpc-csc415-server17 exercise5]$ git add second_file.txt[1P_file.txt[1P_file.txt[1P_file.txt[1P_file.txt[1P_file.txt[1P_file.txtt_file.txth_file.txti_file.txtr_file.txtd_file.txt
+[?2004l]0;sysadmin@hpc-csc415-server17:~/vm-csc415/exercise5[?2004h(base) [sysadmin@hpc-csc415-server17 exercise5]$ git commit[K[K[K[K[Ki[Kommit
+[?2004lhint: Waiting for your editor to close the file... [?1049h[22;0;0t[>4;2m[?1h=[?2004h[?1004h[1;51r[?12h[?12l[22;2t[22;1t[27m[23m[29m[m[H[2J[?25l[51;1H"~/vm-csc415/exercise5/.git/COMMIT_EDITMSG" 14L, 385B[2;1H▽[6n[2;1H  [3;1HPzz\[0%m[6n[3;1H           [1;1H[>c]10;?]11;?[2;1H[34m# Please enter the commit message for your changes. Lines starting[m[2;67H[K[3;1H[34m# with '#' will be ignored, and an empty message aborts the commit.[m[3;68H[K[4;1H[34m#
+# [m[35mCommitter:[m[34m System Administrator <sysadmin@hpc-csc415-server17.hpc.tcnj.edu>
+#
+# On branch [m[35mmaster[m
+[34m# [m[35mChanges to be committed:[m
+[34m#       [m[32mnew file[m[34m: [m[31m  second_file.txt[m
+[34m#       [m[32mnew file[m[34m: [m[31m  third_file.txt[m
+[34m#
+# [m[35mChanges not staged for commit:[m
+[34m#       [m[32mmodified[m[34m: [m[31m  ex5git.txt[m
+[34m#[m
+[94m~                                                                                      [16;1H~                                                                                      [17;1H~                                                                                      [18;1H~                                                                                      [19;1H~                                                                                      [20;1H~                                                                                      [21;1H~                                                                                      [22;1H~                                                                                      [23;1H~                                                                                      [24;1H~                                                                                      [25;1H~                                                                                      [26;1H~                                                                                      [27;1H~                                                                                      [28;1H~                                                                                      [29;1H~                                                                                      [30;1H~                                                                                      [31;1H~                                                                                      [32;1H~                                                                                      [33;1H~                                                                                      [34;1H~                                                                                      [35;1H~                                                                                      [36;1H~                                                                                      [37;1H~                                                                                      [38;1H~                                                                                      [39;1H~                                                                                      [40;1H~                                                                                      [41;1H~                                                                                      [42;1H~                                                                                      [43;1H~                                                                                      [44;1H~                                                                                      [45;1H~                                                                                      [46;1H~                                                                                      [47;1H~                                                                                      [48;1H~                                                                                      [49;1H~                                                                                      [50;1H~                                                                                      [m[51;70H2,1[11CAll[2;1H[?25h[?12$p[?25l[51;60Hb[2;1H[51;61H:[2;1H[51;62H0[2;1H[51;63Hc[2;1H[51;64H0[2;1H[51;65Hc[2;1H[51;66H/[2;1H[51;67H0[2;1H[51;68Hc[2;1H[51;69H0[2;1H[51;60H          [2;1H[27m[23m[29m[m[H[2J[2;1H[96m# Please enter the commit message for your changes. Lines starting
+# with '#' will be ignored, and an empty message aborts the commit.
+#
+# [m[38;5;81mCommitter:[m[96m System Administrator <sysadmin@hpc-csc415-server17.hpc.tcnj.edu>
+#
+# On branch [m[38;5;224mmaster[m
+[96m# [m[38;5;81mChanges to be committed:[m
+[96m#       [m[38;5;121mnew file[m[96m: [m[95m  second_file.txt[m
+[96m#       [m[38;5;121mnew file[m[96m: [m[95m  third_file.txt[m
+[96m#
+# [m[38;5;81mChanges not staged for commit:[m
+[96m#       [m[38;5;121mmodified[m[96m: [m[95m  ex5git.txt[m
+[96m#[m
+[94m~                                                                                      [16;1H~                                                                                      [17;1H~                                                                                      [18;1H~                                                                                      [19;1H~                                                                                      [20;1H~                                                                                      [21;1H~                                                                                      [22;1H~                                                                                      [23;1H~                                                                                      [24;1H~                                                                                      [25;1H~                                                                                      [26;1H~                                                                                      [27;1H~                                                                                      [28;1H~                                                                                      [29;1H~                                                                                      [30;1H~                                                                                      [31;1H~                                                                                      [32;1H~                                                                                      [33;1H~                                                                                      [34;1H~                                                                                      [35;1H~                                                                                      [36;1H~                                                                                      [37;1H~                                                                                      [38;1H~                                                                                      [39;1H~                                                                                      [40;1H~                                                                                      [41;1H~                                                                                      [42;1H~                                                                                      [43;1H~                                                                                      [44;1H~                                                                                      [45;1H~                                                                                      [46;1H~                                                                                      [47;1H~                                                                                      [48;1H~                                                                                      [49;1H~                                                                                      [50;1H~                                                                                      [m[51;70H2,1[11CAll"~/vm-csc415/exercise5/.git/COMMIT_EDITMSG" 14L, 385B[2;1H[?25h[?25l[51;60H^[[2;1H[51;60H  [2;1H[51;60H^[[2;1H[51;60H  [2;1H[?25h[?25l[51;60Hq[2;1H[?25h[?25l[51;61Hq[2;1H[51;1H[1mrecording @q[m[51;13H[K[51;70H2,1[11CAll[2;1H[?25h[?25l[51;60H^M[2;1H[51;60H  [3;1H[51;70H3[3;1H[?25h[?25l[51;60Hq[3;1H[51;1H[K[3;1H[51;70H3,1[11CAll[3;1H[?25h[?25l[51;60Hq[3;1H[?25h[?25l[51;61H^M[3;1H[51;60H   [3;1H[?25h[?25l[51;60H^[[3;1H[51;60H  [3;1H[51;60H^[[3;1H[51;60H  [3;1H[?25h[?25l[51;60H^[[3;1H[51;60H  [3;1H[51;60H^[[3;1H[51;60H  [3;1H[?25h[?25l[51;60H~@k[3;1H[51;60H   [3;2H[51;72H2[3;2H[?25h[?25l[51;60H~@k[3;2H[51;60H   [3;3H[51;72H3[3;3H[?25h[?25l[51;60H~@k[3;3H[51;60H   [3;4H[51;72H4[3;4H[?25h[?25l[51;60H~@k[3;4H[51;60H   [3;5H[51;72H5[3;5H[?25h[?25l[51;60H~@k[3;5H[51;60H   [3;6H[51;72H6[3;6H[?25h[?25l[51;60H~@k[3;6H[51;60H   [3;7H[51;72H7[3;7H[?25h[?25l[51;60H~@k[3;7H[51;60H   [3;8H[51;72H8[3;8H[?25h[?25l[51;60H~@k[3;8H[51;60H   [3;9H[51;72H9[3;9H[?25h[?25l[51;60H~@k[3;9H[51;60H   [3;10H[51;72H10[3;10H[?25h[?25l[51;60H~@k[3;10H[51;60H   [3;11H[51;73H1[3;11H[?25h[?25l[51;60H~@k[3;11H[51;60H   [3;12H[51;73H2[3;12H[?25h[?25l[51;60H~@k[3;12H[51;60H   [3;13H[51;73H3[3;13H[?25h[?25l[51;60H~@k[3;13H[51;60H   [3;14H[51;73H4[3;14H[?25h[?25l[51;60H~@k[3;14H[51;60H   [3;15H[51;73H5[3;15H[?25h[?25l[51;60H~@k[3;15H[51;60H   [3;16H[51;73H6[3;16H[?25h[?25l[51;60H~@k[3;16H[51;60H   [3;17H[51;73H7[3;17H[?25h[?25l[51;60H~@k[3;17H[51;60H   [3;18H[51;73H8[3;18H[?25h[?25l[51;60H~@k[3;18H[51;60H   [3;19H[51;73H9[3;19H[?25h[?25l[51;60H~@k[3;19H[51;60H   [3;20H[51;72H20[3;20H[?25h[?25l[51;60H~@k[3;20H[51;60H   [3;21H[51;73H1[3;21H[?25h[?25l[51;60H~@k[3;21H[51;60H   [4;1H[51;70H4,1 [4;1H[?25h[?25l[51;60H~@k[4;1H[51;60H   [5;21H[51;70H5,21[5;21H[?25h[?25l[51;60H^[[5;21H[51;60H  [5;21H[51;60H^[[5;21H[51;60H  [5;21H[?25h[?25l[51;60H^M[5;21H[51;60H  [6;1H[51;70H6,1 [6;1H[?25h[?25l[51;60H^M[6;1H[51;60H  [7;1H[51;70H7[7;1H[?25h[?25l[51;60H^M[7;1H[51;60H  [8;1H[51;70H8[8;1H[?25h[?25l[51;60H^M[8;1H[51;60H  [9;1H[51;70H9[9;1H[?25h[?25l[51;60H^M[9;1H[51;60H  [10;1H[51;70H10,1[10;1H[?25h[?25l[51;60H^M[10;1H[51;60H  [11;1H[51;71H1[11;1H[?25h[?25l[51;60H^M[11;1H[51;60H  [12;1H[51;71H2[12;1H[?25h[?25l[51;60H^M[12;1H[51;60H  [13;1H[51;71H3[13;1H[?25h[?25l[51;60H^M[13;1H[51;60H  [14;1H[51;71H4[14;1H[?25h[?25l[51;60H^M[14;1H[51;60H  [14;1H[?25h[?25l[51;60H^M[14;1H[51;60H  [14;1H[?25h[?25l[51;60H^M[14;1H[51;60H  [14;1H[?25h[?25l[51;60H^M[14;1H[51;60H  [14;1H[?25h[?25l[51;60H^M[14;1H[51;60H  [14;1H[?25h[?25l[51;60H^M[14;1H[51;60H  [14;1H[?25h[?25l[51;60H^M[14;1H[51;60H  [14;1H[?25h[?25l[51;60H^M[14;1H[51;60H  [14;1H[?25h[?25l[51;60H^M[14;1H[51;60H  [14;1H[?25h[?25l[51;60H^M[14;1H[51;60H  [14;1H[?25h[?25l[51;60H^M[14;1H[51;60H  [14;1H[?25h[?25l[51;60H^M[14;1H[51;60H  [14;1H[?25h[?25l[51;60H^M[14;1H[51;60H  [14;1H[?25h[?25l[51;60H^M[14;1H[51;60H  [14;1H[?25h[?25l[51;60H^M[14;1H[51;60H  [14;1H[?25h[?25l[51;60H^M[14;1H[51;60H  [14;1H[?25h[?25l[51;60H^M[14;1H[51;60H  [14;1H[?25h[?25l[51;60H^M[14;1H[51;60H  [14;1H[?25h[?25l[51;60H^M[14;1H[51;60H  [14;1H[?25h[?25l[51;60H^M[14;1H[51;60H  [14;1H[?25h[?25l[51;60H^M[14;1H[51;60H  [14;1H[?25h[?25l[51;60H^M[14;1H[51;60H  [14;1H[?25h[?25l[51;60H^M[14;1H[51;60H  [14;1H[?25h[?25l[51;60H^M[14;1H[51;60H  [14;1H[?25h[?25l[51;60H^[[14;1H[51;60H  [14;1H[51;60H^[[14;1H[51;60H  [14;1H[?25h[?25l[51;60H^[[14;1H[51;60H  [14;1H[51;60H^[[14;1H[51;60H  [14;1H[?25h[?25l[51;60H:[14;1H[51;60H[K[51;1H:[?25hq[?25l[?2004l[>4;m[23;2t[23;1t[51;1H[K[51;1H[?1004l[?2004l[?1l>[?25h[>4;m[?1049l[23;0;0t[KAborting commit due to empty commit message.
+]0;sysadmin@hpc-csc415-server17:~/vm-csc415/exercise5[?2004h(base) [sysadmin@hpc-csc415-server17 exercise5]$ git commit -m "Third commit"
+[?2004l[master 4980271] Third commit
+ Committer: System Administrator <sysadmin@hpc-csc415-server17.hpc.tcnj.edu>
+Your name and email address were configured automatically based
+on your username and hostname. Please check that they are accurate.
+You can suppress this message by setting them explicitly. Run the
+following command and follow the instructions in your editor to edit
+your configuration file:
+
+    git config --global --edit
+
+After doing this, you may fix the identity used for this commit with:
+
+    git commit --amend --reset-author
+
+ 2 files changed, 2 insertions(+)
+ create mode 100644 second_file.txt
+ create mode 100644 third_file.txt
+]0;sysadmin@hpc-csc415-server17:~/vm-csc415/exercise5[?2004h(base) [sysadmin@hpc-csc415-server17 exercise5]$ git status
+[?2004lOn branch master
+Changes not staged for commit:
+  (use "git add <file>..." to update what will be committed)
+  (use "git restore <file>..." to discard changes in working directory)
+	[31mmodified:   ex5git.txt[m
+	[31mmodified:   first_file.txt[m
+
+no changes added to commit (use "git add" and/or "git commit -a")
+]0;sysadmin@hpc-csc415-server17:~/vm-csc415/exercise5[?2004h(base) [sysadmin@hpc-csc415-server17 exercise5]$ [K(base) [sysadmin@hpc-csc415-server17 exercise5]$ d[Kgit diff
+[?2004l[?1h=[1mdiff --git a/ex5git.txt b/ex5git.txt[m[m
+[1mindex 25eb102..3c91210 100644[m[m
+[1m--- a/ex5git.txt[m[m
+[1m+++ b/ex5git.txt[m[m
+[36m@@ -23,4 +23,177 @@[m [mdrwxr-xr-x  2 sysadmin sysadmin   21 Feb  9 13:58 [01;34minfo[0m[m[m
+ drwxr-xr-x  3 sysadmin sysadmin   30 Feb  9 14:04 [01;34mlogs[0m[m[m
+ drwxr-xr-x 18 sysadmin sysadmin  170 Feb  9 19:41 [01;34mobjects[0m[m[m
+ drwxr-xr-x  4 sysadmin sysadmin   31 Feb  9 13:58 [01;34mrefs[0m[m[m
+[31m-ysadmin@hpc-csc415-server17:~/vm-csc415/exercise5[7m^G[27m(base) [sysadmin@hpc-csc415-server17 exercise5]$ vi f[7m^H[27m[1ms[0mecond_file.tx[m [31mf[7m^H^H^H^H^H^H^H^H^H^H^H^H^H^H[27mt[7m^H^H^H^H[27mt[7m^H^H^H^H^H^H^H^H^H^H^H^H^H^H^H^H^H[27mv[7m^H[27ml[7m^H[27ml[7m^H[27mgit c[7m^H[27mlog --grep="I[7m^H^H^H^H^H^H^H^H^H^H^H^H^H[27m[m [31mfttvllcI[7m^H^H^H^Hc^H[27mgit l[7m^H^H^H^H^H[27ml[7m^H[27mc[7m^H[27mc[7m^H[27mm[7m^H^H^H^H^H^H^H^H^H^H^H[27mc[7m^H[27mm[7m^H^H^H^H^H^H^H^H^H^H^H[27mt[7m^H^H^H^H^H^H^H^H^H^H^H[27m[m[m
+\ No newline at end of file[m[m
+[32m+[m[32mysadmin@hpc-csc415-server17:~/vm-csc415/exercise5[7m^G[27m(base) [sysadmin@hpc-csc415-server17 exercise5]$ vi f[7m^H[27m[1ms[0mecond_file.tx[m [32m[m[32mf[7m^H^H^H^H^H^H^H^H^H^H^H^H^H^H[27mt[7m^H^H^H^H[27mt[7m^H^H^H^H^H^H^H^H^H^H^H^H^H^H^H^H^H[27mv[7m^H[27ml[7m^H[27ml[7m^H[27mgit c[7m^H[27mlog --grep="I[7m^H^H^H^H^H^H^H^H^H^H^H^H^H[27m[m [32m[m[32mfttvllcI[7m^H^H^H^Hc^H[27mgit l[7m^H^H^H^H^H[27ml[7m^H[27mc[7m^H[27mc[7m^H[27mm[7m^H^H^H^H^H^H^H^H^H^H^H[27mc[7m^H[27mm[7m^H^H^H^H^H^H^H^H^H^H^H[27mt[7m^H^H^H^H^H^H^H^H^H^H^H^H^H^H^H^H[27mc[7m^H[27m[1mv[0mi .bash_[m [32m[m[32mfttvllcIllccmcmtc[7m^H^H^H^H^H^Hb^H^H^H^Hl^H[27mm[7m^H[27mcp[7m^H^H^H^H^H^H^H[27mt[7m^H[27m[1mc[0md[7m^H^H^H^H^H^H^H[27mc[7m^H[27mv[7m^H^H^H^H^H^H^H^H^H^H^H^H^H^H^H^H[27mm[7m^H[27mc[7m^H^H^H^H^H^H^H^H^H^H^H[27mmkdi[m [32m[m[32mfttvllcIllccmcmtcmptdcvmc[7m^H^H^H^H[27mc[7m^H^H^H^H^H^H^H^H^H^H^Hs^H[27mc[7m^H[27mg[7m^H[27ml[7m^H[27mcat .git/config[m[41m[7m^M[27m[m[m
+[32m+[m[32m[7m^M[27m[core][m[41m[7m^M[27m[m[m
+[32m+[m       [32mrepositoryformatversion = 0[m[41m[7m^M[27m[m[m
+[32m+[m       [32mfilemode = true[m[41m[7m^M[27m[m[m
+[32m+[m       [32mbare = false[m[41m[7m^M[27m[m[m
+[32m+[m       [32mlogallrefupdates = true[m[41m[7m^M[27m[m[m
+[32m+[m[32mysadmin@hpc-csc415-server17:~/vm-csc415/exercise5[7m^G[27m(base) [sysadmin@hpc-csc415-server17 exercise5]$ l[7m^H[27mvi second_file.tx[m [32m[m[32ml[7m^H^H^H^H^H^H^H^H^H^H^H^H^H^H[27mf[7m^H[27mt[7m^H^H^H^H[27mt[7m^H^H^H^H^H^H^H^H^H^H^H^H^H^H^H^H^H[27mv[7m^H[27ml[7m^H[27ml[7m^H[27mgit c[7m^H[27mlog --grep="I[7m^H^H^H^H^H^H^H^H^H^H^H^H[27m[m [32m[m[32mlfttvllcI[7m^H^H^H^H^Hc^H[27mgit l[7m^H^H^H^H^H[27ml[7m^H[27mc[7m^H[27mc[7m^H[27mc[7m^H[27mg[7m^H[27ml[7m^H[27mgit add .[m[41m[7m^M[27m[m[m
+[32m+[m[32m[7m^M[27mysadmin@hpc-csc415-server17:~/vm-csc415/exercise5[7m^G[27m(base) [sysadmin@hpc-csc415-server17 exercise5]$ l[7m^H[27mvi second_file.[m [32m[m[32ml[7m^H^H^H^H^H^H^H^H^H^H^H^H[27mf[7m^H[27mt[7m^H^H^H^H[27mt[7m^H^H^H^H^H^H^H^H^H^H^H^H^H^H^H^H^H[27mv[7m^H[27ml[7m^H[27ml[7m^H[27mgit c[7m^H[27mc[7m^H[27mlog --grep="I[7m^H^H^H^H^H^H^H^H^H^H^H^H^H[27m[m [32m[m[32mlfttvllccI[7m^H^H^H^Hc^H[27mgit l[7m^H^H^H^H^H[27ml[7m^H[27mc[7m^H[27mc[7m^H[27mc[7m^H[27mg[7m^H[27ml[7m^H[27mgit commit -m "Initial commit"[m[41m[7m^M[27m[m[m
+[32m+[m[32m[7m^M[27m[master 7739669] Initial commit[m[41m[7m^M[27m[m[m
+:[K[K[?1l>]0;sysadmin@hpc-csc415-server17:~/vm-csc415/exercise5[?2004h(base) [sysadmin@hpc-csc415-server17 exercise5]$ 
+[?2004l]0;sysadmin@hpc-csc415-server17:~/vm-csc415/exercise5[?2004h(base) [sysadmin@hpc-csc415-server17 exercise5]$ clear
+[?2004l[H[2J[3J]0;sysadmin@hpc-csc415-server17:~/vm-csc415/exercise5[?2004h(base) [sysadmin@hpc-csc415-server17 exercise5]$ [7mrm -rf .git[27mrm -rf .git
+[?2004l]0;sysadmin@hpc-csc415-server17:~/vm-csc415/exercise5[?2004h(base) [sysadmin@hpc-csc415-server17 exercise5]$ clear
+[?2004l[H[2J[3J]0;sysadmin@hpc-csc415-server17:~/vm-csc415/exercise5[?2004h(base) [sysadmin@hpc-csc415-server17 exercise5]$ clear[Kclearrm -rf .git[6Pcleargit diffstatuscommit -m "Third commit"[Kadd third_file.txtsecond_file.txtcommit -m "Second commit"[7Padd first_file.txt[1Plog --grep="Init"clear[Kgit log --until=2019-01-01since=2019-01-01n 5[K[Kcommit -m "Initial commit"add .[Kcat .git/config[3Pls -la  .git[Kgit initvi second_file.txt[1Pfirst_file.txtsecond_file.txt[1Pthird_file.txtsecond_file.txt[3@touch[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[8Pvi ex5git.txtls[Kcd exercise5vm-csc415ls[Kscript ex5git.txt[6Pls -la .gitcd exercise5vm-csc415[1Pls -la .gitgit commit -m "Second commit"[Kadd first_file.txt[12Pcommitadd first_file.txtlog --grep="Bugfix"[2PInit"clear[Kgit log --author="System"until=2019-01-01since=2019-01-01n 5[Khelp log[5Plogcommit -m "Initial commit"add .[Kcat .git/config[3Pls -la  .git[Kgit initvi first_file.txt[5Pcd exercise5vm-csc415script ex5git.txt[5Pcd exercise5[3@mkdir[C[C[C[C[C[C[C[C[C[C[3Pcd vm-csc415[3@mkdir[C[C[C[C[C[C[C[C[C[Cvi first_file.txt[3@touch[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[8Pcd exercise5vm-csc415vi .bash_profilebash[Kls[Kmv test.txt notatest.txtls[Kmv test.txt notatest.txtls[Kcd test[9@p test.txt[C[C[C[C[C[2Ptouch test.txtcp test.txt test[9Pd[C[C[C[C[Cls[Kmv test.txt notatest.txtls[Kvi bash.bash_profile[4Pcd vm-csc415exercise5touch first_file.txt[3Pvi[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[2Pmkdir vm-csc415[3Pcd[C[C[C[C[C[C[C[C[C[Cmkdir exercise5[3Pcd[C[C[C[C[C[C[C[C[C[Cscript ex5git.txt[5Pcd vm-csc415script ex5git.txt[C2.txt
+[?2004lScript started, output log file is 'ex5git2.txt'.
+]0;sysadmin@hpc-csc415-server17:~/vm-csc415/exercise5[?2004h(base) [sysadmin@hpc-csc415-server17 exercise5]$ vi second_file.txt[1Pfirst_file.txtsecond_file.txt[1Pthird_file.txtsecond_file.txt[3@touch[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[8Pvi ex5git.txtls[Kcd exercise5ls[Kvi ex5git.txttouch second_file.txt[3Pvi[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[1Pthird_file.txtsecond_file.txt[3@touch[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[3Pvi[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[1Pthird_file.txtsecond_file.txt[1Pfirst_file.txtsecond_file.txt[K[K(base) [sysadmin@hpc-csc415-server17 exercise5]$ git int[Kit
+[?2004l[33mhint: Using 'master' as the name for the initial branch. This default branch name[m
+[33mhint: is subject to change. To configure the initial branch name to use in all[m
+[33mhint: of your new repositories, which will suppress this warning, call:[m
+[33mhint:[m
+[33mhint: 	git config --global init.defaultBranch <name>[m
+[33mhint:[m
+[33mhint: Names commonly chosen instead of 'master' are 'main', 'trunk' and[m
+[33mhint: 'development'. The just-created branch can be renamed via this command:[m
+[33mhint:[m
+[33mhint: 	git branch -m <name>[m
+Initialized empty Git repository in /home/sysadmin/vm-csc415/exercise5/.git/
+]0;sysadmin@hpc-csc415-server17:~/vm-csc415/exercise5[?2004h(base) [sysadmin@hpc-csc415-server17 exercise5]$ git initvi second_file.txt[1Pfirst_file.txtsecond_file.txt[1Pthird_file.txtsecond_file.txt[3@touch[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[8Pvi ex5git.txtls[Kcd exercise5vm-csc415ls[Kscript ex5git.txt[6Pls -la .gitcd exercise5vm-csc415[1Pls -la .gitgit commit -m "Second commit"[Kadd first_file.txt[12Pcommitadd first_file.txtlog --grep="Bugfix"[2PInit"clear[Kgit log --author="System"until=2019-01-01since=2019-01-01n 5[Khelp log[5Plogcommit -m "Initial commit"add .[Kcat .git/config[3Pls -la  .git[Kgit initvi first_file.txt[5Pcd exercise5vm-csc415script ex5git.txt[5Pcd exercise5[3@mkdir[C[C[C[C[C[C[C[C[C[C[3Pcd vm-csc415[3@mkdir[C[C[C[C[C[C[C[C[C[Cvi first_file.txt[3@touch[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[8Pcd exercise5vm-csc415vi .bash_profilebash[Kls[Kmv test.txt notatest.txtls[Kcd test[9@p test.txt[C[C[C[C[C[2Ptouch test.txtls[Kpwdmkdir test[6Pexitcd student1[9@sudo passw[C[C[C[C[C[C[C[C[C[C[9Pc[C[C[C[C[C[C[C[C[C[C[7Pexitmkdir testpwd[K[1Plstouch test.txtcp test.txt test[9Pd[C[C[C[C[Cls[Kmv test.txt notatest.txtls[Kvi bash.bash_profile[4Pcd vm-csc415exercise5touch first_file.txt[3Pvi[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[2Pmkdir vm-csc415[3Pcd[C[C[C[C[C[C[C[C[C[Cmkdir exercise5[3Pcd[C[C[C[C[C[C[C[C[C[Cscript ex5git.txt[5Pcd vm-csc415exercise5vi first_file.txt[9Pgit init[2Pls -la  .gitcat .git/config[6Pgit add .commit -m "Initial commit"log[Khelp loglog -n 5-since=2019-01-01until=2019-01-01[1Pauthor="System"clear[Kgit log --grep="Init"Bugfix"[2PInit"clear[Kgit log --author="System"until=2019-01-01since=2019-01-01n 5[Khelp log[5Plogcommit -m "Initial commit"add .[Kcat .git/config[3Pls -la  .gitcat .git/config[6Pgit add .cat .git/config[6Pgit add .
+[?2004l]0;sysadmin@hpc-csc415-server17:~/vm-csc415/exercise5[?2004h(base) [sysadmin@hpc-csc415-server17 exercise5]$ git add .[1Pinitvi second_file.txt[1Pfirst_file.txtsecond_file.txt[1Pthird_file.txtsecond_file.txt[3@touch[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[8Pvi ex5git.txtls[Kcd exercise5vm-csc415ls[Kscript ex5git.txt[6Pls -la .gitcd exercise5vm-csc415[1Pls -la .gitgit commit -m "Second commit"[Kadd first_file.txt[12Pcommitadd first_file.txtlog --grep="Bugfix"[2PInit"clear[Kgit log --author="System"until=2019-01-01since=2019-01-01n 5[Khelp log[5Plogcommit -m "Initial commit"add .[Kcat .git/config[3Pls -la  .gitcat .git/config[6Pgit add .commit -m "Initial commit"
+[?2004l[master (root-commit) cf3777e] Initial commit
+ Committer: System Administrator <sysadmin@hpc-csc415-server17.hpc.tcnj.edu>
+Your name and email address were configured automatically based
+on your username and hostname. Please check that they are accurate.
+You can suppress this message by setting them explicitly. Run the
+following command and follow the instructions in your editor to edit
+your configuration file:
+
+    git config --global --edit
+
+After doing this, you may fix the identity used for this commit with:
+
+    git commit --amend --reset-author
+
+ 3 files changed, 279 insertions(+)
+ create mode 100644 ex5git.txt
+ create mode 100644 ex5git2.txt
+ create mode 100644 first_file.txt
+]0;sysadmin@hpc-csc415-server17:~/vm-csc415/exercise5[?2004h(base) [sysadmin@hpc-csc415-server17 exercise5]$ git commit -m "Initial commit"add .[K[1Pinitvi second_file.txt[1Pfirst_file.txtsecond_file.txt[1Pfirst_file.txtsecond_file.txt[10Pgit initadd .[1Pinitvi second_file.txt[1Pfirst_file.txtsecond_file.txt[1Pthird_file.txtsecond_file.txt[3@touch[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[8Pvi ex5git.txtls[Kcd exercise5vm-csc415ls[Kscript ex5git.txt[6Pls -la .gitcd exercise5vm-csc415[1Pls -la .gitgit commit -m "Second commit"[Kadd first_file.txt[12Pcommitadd first_file.txtlog --grep="Bugfix"[2PInit"clear[Kgit log --author="System"until=2019-01-01since=2019-01-01n 5[Khelp log[5Plogcommit -m "Initial commit"log[Kcommit -m "Initial commit"log[K
+[?2004l[?1h=[33mcommit cf3777ea847eb2ad179dc75abcae0dc22645b468[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mmaster[m[33m)[m[m
+Author: System Administrator <sysadmin@hpc-csc415-server17.hpc.tcnj.edu>[m
+Date:   Tue Feb 10 11:45:07 2026 -0500[m
+[m
+    Initial commit[m
+[K[?1l>]0;sysadmin@hpc-csc415-server17:~/vm-csc415/exercise5[?2004h(base) [sysadmin@hpc-csc415-server17 exercise5]$ git logcommit -m "Initial commit"add .[K[1Pinitvi second_file.txt[1Pfirst_file.txtsecond_file.txt[1Pthird_file.txtsecond_file.txt[3@touch[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[8Pvi ex5git.txtls[Kcd exercise5vm-csc415ls[Kscript ex5git.txt[6Pls -la .gitcd exercise5vm-csc415[1Pls -la .gitgit commit -m "Second commit"[Kadd first_file.txt[12Pcommitadd first_file.txtlog --grep="Bugfix"[2PInit"clear[Kgit log --author="System"until=2019-01-01since=2019-01-01n 5[Khelp loglog -n 5help log[5Plogcommit -m "Initial commit"add .[Kcommit -m "Initial commit"log[Khelp loglog -n 5
+[?2004l[?1h=[33mcommit cf3777ea847eb2ad179dc75abcae0dc22645b468[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mmaster[m[33m)[m[m
+Author: System Administrator <sysadmin@hpc-csc415-server17.hpc.tcnj.edu>[m
+Date:   Tue Feb 10 11:45:07 2026 -0500[m
+[m
+    Initial commit[m
+[K[?1l>]0;sysadmin@hpc-csc415-server17:~/vm-csc415/exercise5[?2004h(base) [sysadmin@hpc-csc415-server17 exercise5]$ git log -n 5[Kcommit -m "Initial commit"add .[K[1Pinitvi second_file.txt[1Pfirst_file.txtsecond_file.txt[1Pthird_file.txtsecond_file.txt[3@touch[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[8Pvi ex5git.txtls[Kcd exercise5vm-csc415ls[Kscript ex5git.txt[6Pls -la .gitcd exercise5vm-csc415[1Pls -la .gitgit commit -m "Second commit"[Kadd first_file.txt[12Pcommitadd first_file.txtlog --grep="Bugfix"[2PInit"clear[Kgit log --author="System"until=2019-01-01since=2019-01-01n 5[Khelp log[5Plogcommit -m "Initial commit"add .[Kcat .git/config[3Pls -la  .git[Kgit initvi first_file.txt[5Pcd exercise5vm-csc415script ex5git.txt[5Pcd exercise5[3@mkdir[C[C[C[C[C[C[C[C[C[C[3Pcd vm-csc415mkdir exercise5[3Pcd[C[C[C[C[C[C[C[C[C[Cscript ex5git.txt[5Pcd vm-csc415exercise5vi first_file.txt[9Pgit init[2Pls -la  .gitcat .git/config[6Pgit add .commit -m "Initial commit"log[Khelp loglog -n 5-since=2019-01-01
+[?2004l[?1h=[33mcommit cf3777ea847eb2ad179dc75abcae0dc22645b468[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mmaster[m[33m)[m[m
+Author: System Administrator <sysadmin@hpc-csc415-server17.hpc.tcnj.edu>[m
+Date:   Tue Feb 10 11:45:07 2026 -0500[m
+[m
+    Initial commit[m
+[K[?1l>]0;sysadmin@hpc-csc415-server17:~/vm-csc415/exercise5[?2004h(base) [sysadmin@hpc-csc415-server17 exercise5]$ git log --since=2019-01-01n 5[K[Kcommit -m "Initial commit"add .[K[1Pinitvi second_file.txt[1Pfirst_file.txtsecond_file.txt[1Pthird_file.txtsecond_file.txt[3@touch[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[8Pvi ex5git.txtls[Kcd exercise5vm-csc415ls[Kscript ex5git.txt[6Pls -la .gitcd exercise5vm-csc415[1Pls -la .gitgit commit -m "Second commit"[Kadd first_file.txt[12Pcommitadd first_file.txtlog --grep="Bugfix"[2PInit"clear[Kgit log --author="System"until=2019-01-01since=2019-01-01n 5[Khelp log[5Plogcommit -m "Initial commit"add .[Kcat .git/config[3Pls -la  .git[Kgit initvi first_file.txt[9Pgit init[2Pls -la  .gitcat .git/config[6Pgit add .commit -m "Initial commit"log[Khelp loglog -n 5-since=2019-01-01until=2019-01-01
+[?2004l[?1h=[K[?1l>]0;sysadmin@hpc-csc415-server17:~/vm-csc415/exercise5[?2004h(base) [sysadmin@hpc-csc415-server17 exercise5]$ git log --until=2019-01-01since=2019-01-01n 5[K[Kcommit -m "Initial commit"add .[K[1Pinitvi second_file.txt[1Pfirst_file.txtsecond_file.txt[1Pthird_file.txtsecond_file.txt[3@touch[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[8Pvi ex5git.txtls[Kcd exercise5vm-csc415ls[Kscript ex5git.txt[6Pls -la .gitcd exercise5vm-csc415[1Pls -la .gitgit commit -m "Second commit"[Kadd first_file.txt[12Pcommitadd first_file.txtlog --grep="Bugfix"[2PInit"clear[Kgit log --author="System"until=2019-01-01[1Pauthor="System"
+[?2004l[?1h=[33mcommit cf3777ea847eb2ad179dc75abcae0dc22645b468[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mmaster[m[33m)[m[m
+Author: [1;31mSystem[m Administrator <sysadmin@hpc-csc415-server17.hpc.tcnj.edu>[m
+Date:   Tue Feb 10 11:45:07 2026 -0500[m
+[m
+    Initial commit[m
+[K[?1l>]0;sysadmin@hpc-csc415-server17:~/vm-csc415/exercise5[?2004h(base) [sysadmin@hpc-csc415-server17 exercise5]$ git log --author="System"until=2019-01-01since=2019-01-01n 5[K[Kcommit -m "Initial commit"add .[K[1Pinitvi second_file.txt[1Pfirst_file.txtsecond_file.txt[1Pthird_file.txtsecond_file.txt[3@touch[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[8Pvi ex5git.txtls[Kcd exercise5vm-csc415ls[Kscript ex5git.txt[6Pls -la .gitcd exercise5vm-csc415[1Pls -la .gitgit commit -m "Second commit"[Kadd first_file.txt[12Pcommitadd first_file.txtlog --grep="Bugfix"[2PInit"
+[?2004l[?1h=[33mcommit cf3777ea847eb2ad179dc75abcae0dc22645b468[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mmaster[m[33m)[m[m
+Author: System Administrator <sysadmin@hpc-csc415-server17.hpc.tcnj.edu>[m
+Date:   Tue Feb 10 11:45:07 2026 -0500[m
+[m
+    [1;31mInit[mial commit[m
+[K[?1l>]0;sysadmin@hpc-csc415-server17:~/vm-csc415/exercise5[?2004h(base) [sysadmin@hpc-csc415-server17 exercise5]$ git log --grep="Init"[C[1P"[1P"[1P"[1P"B"u"g"f"i"x"
+[?2004l[?1h=[K[?1l>]0;sysadmin@hpc-csc415-server17:~/vm-csc415/exercise5[?2004h(base) [sysadmin@hpc-csc415-server17 exercise5]$ git log --grep="Bugfix"[2PInit"author="System"until=2019-01-01since=2019-01-01n 5[K[Kcommit -m "Initial commit"add .[K[1Pinitvi second_file.txt[1Pfirst_file.txtsecond_file.txt[1Pthird_file.txtsecond_file.txt[3@touch[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[8Pvi ex5git.txtls[Kcd exercise5vm-csc415ls[Kscript ex5git.txt[6Pls -la .gitcd exercise5vm-csc415[1Pls -la .gitgit commit -m "Second commit"[Kadd first_file.txt[12Pcommitadd first_file.txt[12Pcommit -m "Second commit"[Kadd first_file.txt[12Pcommit -m "Second commit"[Kadd first_file.txt[12Pcommitadd first_file.txt[12Pcommit -m "Second commit"[18Pls -la .gitcd vm-csc415exercise5[1Pls -la .gitscript ex5git.txtls[Kcd vm-csc415exercise5ls[Kvi ex5git.txttouch second_file.txt[3Pvi[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[3@touch[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[8Pvi ex5git.txttouch second_file.txt[3Pvi[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[1Pthird_file.txtsecond_file.txt[1Pfirst_file.txtsecond_file.txt[10Pgit initadd .commit -m "Initial commit"log[K -n 5-since=2019-01-01until=2019-01-01[1Pauthor="System"[4Pgrep="Init"Bugfix"[Kgit log --grep="Bugfix"[2PInit"author="System"until=2019-01-01since=2019-01-01n 5[K[Kcommit -m "Initial commit"add .[K[1Pinitvi second_file.txt[1Pfirst_file.txtsecond_file.txt[1Pthird_file.txtsecond_file.txt[3@touch[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[8Pvi ex5git.txtls[Kcd exercise5vm-csc415ls[Kscript ex5git.txt[6Pls -la .gitcd exercise5vm-csc415[1Pls -la .gitgit commit -m "Second commit"[K -m "Second commit"[18Pls -la .gitcd vm-csc415exercise5[1Pls -la .gitscript ex5git.txtls[Kcd vm-csc415exercise5ls[Kvi ex5git.txttouch second_file.txt[3Pvi[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[1Pthird_file.txtsecond_file.txt[1Pfirst_file.txtsecond_file.txt[1Pthird_file.txtsecond_file.txt[3@touch[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[8Pvi ex5git.txtls[Kcd exercise5vm-csc415ls[Kscript ex5git.txt[6Pls -la .gitcd exercise5vm-csc415[1Pls -la .gitgit commit -m "Second commit"[Kadd first_file.txt[12Pcommitadd first_file.txtlog --grep="Bugfix"[2PInit"clear[Kgit log --author="System"until=2019-01-01since=2019-01-01n 5[Khelp log[5Plogcommit -m "Initial commit"log[Khelp loglog -n 5-since=2019-01-01until=2019-01-01[1Pauthor="System"clear[Kgit log --grep="Init"Bugfix"[1Padd first_file.txt[12Pcommitadd first_file.txt[12Pcommit -m "Second commit"[18Pls -la .gitcd vm-csc415exercise5[1Pls -la .gitscript ex5git.txtls[Kscript ex5git.txtls[Kcd vm-csc415exercise5ls[Kvi ex5git.txttouch second_file.txt[3Pvi[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[1Pthird_file.txtsecond_file.txt[1Pfirst_file.txtsecond_file.txt[10Pgit initadd .commit -m "Initial commit"log[K -n 5-since=2019-01-01until=2019-01-01[1Pauthor="System"[4Pgrep="Init"Bugfix"[Kgit log --grep="Bugfix"[2PInit"author="System"until=2019-01-01since=2019-01-01n 5[K[Kcommit -m "Initial commit"add .[K[1Pinitvi second_file.txt[1Pfirst_file.txtsecond_file.txt[10Pgit init[K[K[K[K[K[K[K[Kgit.[K add f[Ksecond_file.txt
+[?2004l]0;sysadmin@hpc-csc415-server17:~/vm-csc415/exercise5[?2004h(base) [sysadmin@hpc-csc415-server17 exercise5]$ git add second_file.txtlog --grep="Bugfix"[2PInit"[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[Kstatus
+[?2004lOn branch master
+Changes to be committed:
+  (use "git restore --staged <file>..." to unstage)
+	[32mnew file:   second_file.txt[m
+
+Changes not staged for commit:
+  (use "git add <file>..." to update what will be committed)
+  (use "git restore <file>..." to discard changes in working directory)
+	[31mmodified:   ex5git.txt[m
+	[31mmodified:   ex5git2.txt[m
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+	[31mthird_file.txt[m
+
+]0;sysadmin@hpc-csc415-server17:~/vm-csc415/exercise5[?2004h(base) [sysadmin@hpc-csc415-server17 exercise5]$ git statusadd second_file.txtlog --grep="Bugfix"add second_file.txt[C[C[C[C[1P_file.txt[1P_file.txt[1P_file.txt[1P_file.txt[1P_file.txt[1P_file.txtt_file.txth_file.txti_file.txtr_file.txtd_file.txt
+[?2004l]0;sysadmin@hpc-csc415-server17:~/vm-csc415/exercise5[?2004h(base) [sysadmin@hpc-csc415-server17 exercise5]$ git add third_file.txt[12Pstatusadd second_file.txtlog --grep="Bugfix"[2PInit"author="System"until=2019-01-01since=2019-01-01n 5[K[Kcommit -m "Initial commit"add .[K[1Pinitadd .commit -m "Initial commit"log[K -n 5-since=2019-01-01until=2019-01-01[1Pauthor="System"[4Pgrep="Init"Bugfix"add second_file.txtstatus[Kadd third_file.txt[Kgit add third_file.txt[12Pstatus
+[?2004lOn branch master
+Changes to be committed:
+  (use "git restore --staged <file>..." to unstage)
+	[32mnew file:   second_file.txt[m
+	[32mnew file:   third_file.txt[m
+
+Changes not staged for commit:
+  (use "git add <file>..." to update what will be committed)
+  (use "git restore <file>..." to discard changes in working directory)
+	[31mmodified:   ex5git.txt[m
+	[31mmodified:   ex5git2.txt[m
+
+]0;sysadmin@hpc-csc415-server17:~/vm-csc415/exercise5[?2004h(base) [sysadmin@hpc-csc415-server17 exercise5]$ git statusadd third_file.txt[12Pstatusadd second_file.txtlog --grep="Bugfix"[2PInit"author="System"until=2019-01-01since=2019-01-01n 5[K[Kcommit -m "Initial commit"add .[Kcommit -m "Initial commit"[1P"[1P"[1P"[1P"[1P"[1P"[1P"[1P"[1P"[1P"[1P"[1P"[1P"[1P"A"d"d"e"d" "s"e"c"o"n"d" "a"n"d" "t"h"i"r"d" "f"i"l"e"
+[?2004l[master 9516747] Added second and third file
+ Committer: System Administrator <sysadmin@hpc-csc415-server17.hpc.tcnj.edu>
+Your name and email address were configured automatically based
+on your username and hostname. Please check that they are accurate.
+You can suppress this message by setting them explicitly. Run the
+following command and follow the instructions in your editor to edit
+your configuration file:
+
+    git config --global --edit
+
+After doing this, you may fix the identity used for this commit with:
+
+    git commit --amend --reset-author
+
+ 2 files changed, 2 insertions(+)
+ create mode 100644 second_file.txt
+ create mode 100644 third_file.txt
+]0;sysadmin@hpc-csc415-server17:~/vm-csc415/exercise5[?2004h(base) [sysadmin@hpc-csc415-server17 exercise5]$ git commit -m "Added second and third file"status[K
+[?2004lOn branch master
+Changes not staged for commit:
+  (use "git add <file>..." to update what will be committed)
+  (use "git restore <file>..." to discard changes in working directory)
+	[31mmodified:   ex5git.txt[m
+	[31mmodified:   ex5git2.txt[m
+
+no changes added to commit (use "git add" and/or "git commit -a")
+]0;sysadmin@hpc-csc415-server17:~/vm-csc415/exercise5[?2004h(base) [sysadmin@hpc-csc415-server17 exercise5]$ git statuscommit -m "Added second and third file"status[Kadd third_file.txt[12Pstatuscommit -m "Added second and third file"status[K[Kgit status
+[?2004lOn branch master
+Changes not staged for commit:
+  (use "git add <file>..." to update what will be committed)
+  (use "git restore <file>..." to discard changes in working directory)
+	[31mmodified:   ex5git.txt[m
+	[31mmodified:   ex5git2.txt[m
+	[31mmodified:   first_file.txt[m
+
+no changes added to commit (use "git add" and/or "git commit -a")
+]0;sysadmin@hpc-csc415-server17:~/vm-csc415/exercise5[?2004h(base) [sysadmin@hpc-csc415-server17 exercise5]$ git diff
+[?2004l[?1h=[1mdiff --git a/ex5git.txt b/ex5git.txt[m[m
+[1mindex 4172009..4c430cd 100644[m[m
+[1m--- a/ex5git.txt[m[m
+[1m+++ b/ex5git.txt[m[m
+[36m@@ -261,4 +261,108 @@[m [mno changes added to commit (use "git add" and/or "git commit -a")[m[m
+ [33mhint: 'development'. The just-created branch can be renamed via this command:[m[m[m
+ [33mhint:[m[m[m
+ [33mhint:  git branch -m <name>[m[m[m
+[31m-Initialized empty Git repository in /home/sysadmin/vm-csc415[m[m
+\ No newline at end of file[m[m
+[32m+[m[32mInitialized empty Git repository in /home/sysadmin/vm-csc415/exercise5/.git/[m[41m[7m^M[27m[m[m
+[32m+[m[32mysadmin@hpc-csc415-server17:~/vm-csc415/exercise5[7m^G[27m(base) [sysadmin@hpc-csc415-server17 exercise5]$ vi f[7m^H[27mt[7m^H^H^H^H[27mt[7m^H^H^H^H^H^H^H^H^H^H^H^H^H^H^H^H^H[27mv[7m^H[27ml[7m^H[27ml[7m^H[27mgit commit -m "Second com[m [32m[m[32mfttvll[7m^H^H^H^H^H^H^H^H^H^H^H^H^H^H^H^H^H^H^H^H^H[27mc[7m^H[27mlog --grep="I[7m^H^H^H^H^H^H^H^H^H^H^H^H^H^H^H^H^H[27mgit l[7m^H^H^H^H^H[27ml[7m^H[27mc[7m^H[27mc[7m^H[27mm[7m^H^H^H^H^H^H^H^H^H^H^H[27mc[7m^H[27mm[7m^H^H^H^H^H^H^H^H^H^H^H[27mt[7m^H^H^H^H^H^H^H^H^H^H^H^[27m[m [32m[m[32mfttvllcIllccmcmt[7m^H^H^H^H^H[27mc[7m^H[27m[1mc[0mp[7m^H^H^H^H^H^H^H[27mt[7m^H[27me[7m^H[27ms[7m^H^H^H^H^H^H^H^H^H^H^H[27mc[7m^H^H^H^H^H^H^H^H^H^H^H[27ml[7m^H[27mt[7m^H[27m[1mc[0md[7m^H^H^H^H^H^H^H[27mc[7m^H[27mv[7m^H^H^H^H^H^H^H^H^H^H^H^H^H^H^H^H[27mm[7m^H[27mc[7m^H^H^H^H^H^H^H^H^H^H^Hm^H[27mc[7m^H^H^H^H^H^H^H^H^H^H^H[27msc[m [32m[m[32mfttvllcIllccmcmtcptescltdcvmcc[7m^H^H[27mc[7m^H[27mg[7m^H[27ml[7m^H[27mgit log --a[7m^H^H^H^H^H^H^H^H^H^H^Hc^H[27mgit log --grep="I[7m^H^H^H^H^H^H^H^H^H^H^H^H^H^H^H^H^Hc^H[27mgit l[7m^H^H^H^H^H[27ml[7m^H[27mg[7m^H[27mgit add .[m[41m[7m^M[27m[m[m
+[32m+[m[32m[7m^M[27mysadmin@hpc-csc415-server17:~/vm-csc415/exercise5[7m^G[27m(base) [sysadmin@hpc-csc415-server17 exercise5]$ git i[7m^H^H^H^H^Hv[27mi f[7m^H[27mt[7m^H^H^H^H[27mt[7m^H^H^H^H^H^H^H^H^H^H^H^H^H^H^H^H^H[27mv[7m^H[27mscript ex5git[m [32m[m[32mifttv[7m^H^H^H^H^H^H^H^H^H^H^H^H^H[27ml[7m^H[27ml[7m^H[27mgit c[7m^H[27mlog --grep="I[7m^H^H^H^H^H^H^H^H^H^H^H^H^H^H^H^H^H[27mgit l[7m^H^H^H^H^H[27ml[7m^H[27mgit commit -m "Initial commit"[m[41m[7m^M[27m[m[m
+[32m+[m[32m[7m^M[27m[master (root-commit) cf3777e] Initial commit[m[41m[7m^M[27m[m[m
+[32m+[m[32m Committer: System Administrator <sysadmin@hpc-csc415-server17.hpc.tcnj.edu>[m[41m[7m^M[27m[m[m
+[32m+[m[32mYour name and email address were configured automatically based[m[41m[7m^M[27m[m[m
+[32m+[m[32mon your username and hostname. Please check that they are accurate.[m[41m[7m^M[27m[m[m
+[32m+[m[32mYou can suppress this message by setting them explicitly. Run the[m[41m[7m^M[27m[m[m
+[32m+[m[32mfollowing command and follow the instructions in your editor to edit[m[41m[7m^M[27m[m[m
+[32m+[m[32myour configuration file:[m[41m[7m^M[27m[m[m
+[32m+[m[41m[7m^M[27m[m[m
+[32m+[m[32m    git config --global --edit[m[41m[7m^M[27m[m[m
+[32m+[m[41m[7m^M[27m[m[m
+[32m+[m[32mAfter doing this, you may fix the identity used for this commit with:[m[41m[7m^M[27m[m[m
+[32m+[m[41m[7m^M[27m[m[m
+[32m+[m[32m    git commit --amend --reset-author[m[41m[7m^M[27m[m[m
+[32m+[m[41m[7m^M[27m[m[m
+[32m+[m[32m 3 files changed, 279 insertions(+)[m[41m[7m^M[27m[m[m
+[32m+[m[32m create mode 100644 ex5git.txt[m[41m[7m^M[27m[m[m
+[32m+[m[32m create mode 100644 ex5git2.txt[m[41m[7m^M[27m[m[m
+[32m+[m[32m create mode 100644 first_file.txt[m[41m[7m^M[27m[m[m
+[32m+[m[32mysadmin@hpc-csc415-server17:~/vm-csc415/exercise5[7m^G[27m(base) [sysadmin@hpc-csc415-server17 exercise5]$ git i[7m^H^H^H^H^H[27mvi f[7m^H[27mf[7m^H^H^H^H[27mgit i[7m^H^H^H^H^H[27mvi f[7m^H[27mt[7m^H^H^H^H[27mt[7m^H^H^H^H^H^H^H^H^H^H^H^H^H[27m[m [32m[m[32miffgiftt[7m^H^H^H^H[27mv[7m^H[27ml[7m^H[27ml[7m^H[27mgit c[7m^H[27mlog --grep="I[7m^H^H^H^H^H^H^H^H^H^H^H^H^H^H^H^H^H[27mgit l[7m^H[27mlog[m[41m[7m^M[27m[m[m
+[32m+[m[32m[7m^M^M[27m[33mcommit cf3777ea847eb2ad179dc75abcae0dc22645b468[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mmaster[m[33m)[m[m[m[41m[7m^M[27m[m[m
+[32m+[m[32mAuthor: System Administrator <sysadmin@hpc-csc415-server17.hpc.tcnj.edu>[m[m[41m[7m^M[27m[m[m
+[32m+[m[32mDate:   Tue Feb 10 11:45:07 2026 -0500[m[m[41m[7m^M[27m[m[m
+[32m+[m[32m[m[m[41m[7m^M[27m[m[m
+[32m+[m[32m    Initial commit[m[m[41m[7m^M[27m[m[m
+[32m+[m[32m[7m^M[27mysadmin@hpc-csc415-server17:~/vm-csc415/exercise5[7m^G[27m(base) [sysadmin@hpc-csc415-server17 exercise5]$ git i[7m^H^H^H^H^H[27mvi f[7m^H[27mt[7m^H^H^H^H[27mt[7m^H^H^H^H^H^H^H^H^H^H^H^H^H^H^H^H^H[27mv[7m^H[27mscript ex5git[m [32m[m[32mifttv[7m^H^H^H^H^H^H^H^H^H^H^H^H^H[27ml[7m^H[27ml[7m^H[27mgit c[7m^H[27mlog --grep="I[7m^H^H^H^H^H^H^H^H^H^H^H^H^H^H^H^H^H[27mgit l[7m^H[27mlog -n 5[m[41m[7m^M[27m[m[m
+[32m+[m[32m[7m^M^M[27m[33mcommit cf3777ea847eb2ad179dc75abcae0dc22645b468[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mmaster[m[33m)[m[m[m[41m[7m^M[27m[m[m
+[32m+[m[32mAuthor: System Administrator <sysadmin@hpc-csc415-server17.hpc.tcnj.edu>[m[m[41m[7m^M[27m[m[m
+[32m+[m[32mDate:   Tue Feb 10 11:45:07 2026 -0500[m[m[41m[7m^M[27m[m[m
+[32m+[m[32m[m[m[41m[7m^M[27m[m[m
+[32m+[m[32m    Initial commit[m[m[41m[7m^M[27m[m[m
+[32m+[m[32m[7m^M[27mysadmin@hpc-csc415-server17:~/vm-csc415/exercise5[7m^G[27m(base) [sysadmin@hpc-csc415-server17 exercise5]$ git i[7m^H^H^H^H^H[27mvi f[7m^H[27mt[7m^H^H^H^H[27mt[7m^H^H^H^H^H^H^H^H^H^H^H^H^H^H^H^H^H[27mv[7m^H[27mscript ex5git[m [32m[m[32mifttv[7m^H^H^H^H^H^H^H^H^H^H^H^H^H[27ml[7m^H[27ml[7m^H[27mgit c[7m^H[27mlog --grep="I[7m^H^H^H^H^H^H^H^H^H^H^H^H^H^H^H^H^H[27mgit l[7m^H^H^H^H^H[27ml[7m^H[27mc[7m^H[27mc[7m^H[27mm[7m^H^H^H^H^H^H^H^H^H^H^H[27mc[7m^H[27mc[7m^H^H^H^H^H^H^H^H^H^H^Hs^H[27mc[7m^H[27mg[7m^H[27ml[7m^H[27mgit commit -m "Initial [m :[K[K[K:[K[K[?1l>]0;sysadmin@hpc-csc415-server17:~/vm-csc415/exercise5[?2004h(base) [sysadmin@hpc-csc415-server17 exercise5]$ 
+[?2004l]0;sysadmin@hpc-csc415-server17:~/vm-csc415/exercise5[?2004h(base) [sysadmin@hpc-csc415-server17 exercise5]$ git diff first-[K_file.txt
+[?2004l[?1h=[1mdiff --git a/first_file.txt b/first_file.txt[m[m
+[1mindex 4410ed4..42bef48 100644[m[m
+[1m--- a/first_file.txt[m[m
+[1m+++ b/first_file.txt[m[m
+[36m@@ -1 +1 @@[m[m
+[31m-This is my first file.[m[m
+[32m+[m[32mThis is my first file that I added.[m[m
+[K[?1l>]0;sysadmin@hpc-csc415-server17:~/vm-csc415/exercise5[?2004h(base) [sysadmin@hpc-csc415-server17 exercise5]$ git diff first_file.txt[K first_file.txt
+[?2004l[?1h=[1mdiff --git a/first_file.txt b/first_file.txt[m[m
+[1mindex 4410ed4..863a746 100644[m[m
+[1m--- a/first_file.txt[m[m
+[1m+++ b/first_file.txt[m[m
+[36m@@ -1 +1 @@[m[m
+[31m-This is my first file.[m[m
+[32m+[m[32mThis is the first file that I added.[m[m
+[K[?1l>]0;sysadmin@hpc-csc415-server17:~/vm-csc415/exercise5[?2004h(base) [sysadmin@hpc-csc415-server17 exercise5]$ git diff first_file.txt[K first_file.txt thirdf[K_file.txt
+[?2004l[?1h=[1mdiff --git a/first_file.txt b/first_file.txt[m[m
+[1mindex 4410ed4..863a746 100644[m[m
+[1m--- a/first_file.txt[m[m
+[1m+++ b/first_file.txt[m[m
+[36m@@ -1 +1 @@[m[m
+[31m-This is my first file.[m[m
+[32m+[m[32mThis is the first file that I added.[m[m
+[1mdiff --git a/third_file.txt b/third_file.txt[m[m
+[1mindex 87d495b..4c6f8f2 100644[m[m
+[1m--- a/third_file.txt[m[m
+[1m+++ b/third_file.txt[m[m
+[36m@@ -1 +1 @@[m[m
+[31m-This is the third file.[m[m
+[32m+[m[32mThis is the third file. Git is really useful.[m[m
+[K[?1l>]0;sysadmin@hpc-csc415-server17:~/vm-csc415/exercise5[?2004h(base) [sysadmin@hpc-csc415-server17 exercise5]$ clear
+[?2004l[H[2J[3J]0;sysadmin@hpc-csc415-server17:~/vm-csc415/exercise5[?2004h(base) [sysadmin@hpc-csc415-server17 exercise5]$ git status
+[?2004lOn branch master
+Changes not staged for commit:
+  (use "git add <file>..." to update what will be committed)
+  (use "git restore <file>..." to discard changes in working directory)
+	[31mmodified:   ex5git.txt[m
+	[31mmodified:   ex5git2.txt[m
+	[31mmodified:   first_file.txt[m
+	[31mmodified:   third_file.txt[m
+
+no changes added to commit (use "git add" and/or "git commit -a")
+]0;sysadmin@hpc-csc415-server17:~/vm-csc415/exercise5[?2004h(base) [sysadmin@hpc-csc415-server17 exercise5]$ [K(base) [sysadmin@hpc-csc415-server17 exercise5]$ got [K[Kit a[K[K[K[K[Kit add first_file.txt
+[?2004l]0;sysadmin@hpc-csc415-server17:~/vm-csc415/exercise5[?2004h(base) [sysadmin@hpc-csc415-server17 exercise5]$ git diff
+[?2004l[?1h=[1mdiff --git a/ex5git.txt b/ex5git.txt[m[m
+[1mindex 4172009..295d588 100644[m[m
+[1m--- a/ex5git.txt[m[m
+[1m+++ b/ex5git.txt[m[m
+[36m@@ -261,4 +261,178 @@[m [mno changes added to commit (use "git add" and/or "git commit -a")[m[m
+ [33mhint: 'development'. The just-created branch can be renamed via this command:[m[m[m
+ [33mhint:[m[m[m
+ [33mhint:  git branch -m <name>[m[m[m
+[31m-Initialized empty Git repository in /home/sysadmin/vm-csc415[m[m
+\ No newline at end of file[m[m
+[32m+[m[32mInitialized empty Git repository in /home/sysadmin/vm-csc415/exercise5/.git/[m[41m[7m^M[27m[m[m
+[32m+[m[32mysadmin@hpc-csc415-server17:~/vm-csc415/exercise5[7m^G[27m(base) [sysadmin@hpc-csc415-server17 exercise5]$ vi f[7m^H[27m[1ms[0mecond_file.tx[m [32m[m[32mf[7m^H^H^H^H^H^H^H^H^H^H^H^H^H^H[27mt[7m^H^H^H^H[27mt[7m^H^H^H^H^H^H^H^H^H^H^H^H^H^H^H^H^H[27mv[7m^H[27ml[7m^H[27ml[7m^H[27mgit c[7m^H[27mlog --grep="I[7m^H^H^H^H^H^H^H^H^H^H^H^H^H[27m[m [32m[m[32mfttvllcI[7m^H^H^H^Hc^H[27mgit l[7m^H^H^H^H^H[27ml[7m^H[27mc[7m^H[27mc[7m^H[27mm[7m^H^H^H^H^H^H^H^H^H^H^H[27mc[7m^H[27mm[7m^H^H^H^H^H^H^H^H^H^H^H[27mt[7m^H^H^H^H^H^H^H^H^H^H^H^H^H^H^H^H[27mc[7m^H[27m[1mv[0mi .bash_[m [32m[m[32mfttvllcIllccmcmtc[7m^H^H^H^H^H^Hb^H^H^H^Hl^H[27mm[7m^H[27mcp[7m^H^H^H^H^H^H^H[27mt[7m^H[27me[7m^H[27ms[7m^H^H^H^H^H^H^H^H^H^H^H[27mc[7m^H^H^H^H^H^H^H^H^H^H^H[27ml[7m^H[27mt[7m^H[27m[1mc[0md[7m^H^H^H^H^H^H^H[27mmv test.txt [m [32m[m[32mfttvllcIllccmcmtcmptescltd[7m^H^H^H^H^H^H^H^H^H^H^H^Hl^H[27mv[7m^H[27mc[7m^H[27mv[7m^H^H^H^H^H^H^H^H^H^H^H^H^H^H^H^H[27mm[7m^H[27mc[7m^H^H^H^H^H^H^H^H^H^H^H[27mc[7m^H^H^H^H^H^H^H^H^H^H^H[27mscript ex5g[m [32m[m[32mfttvllcIllccmcmtcmptescltdvcvmcc[7m^H^H^H^H^H^H^H^H^H^H^H[27mc[7m^H[27mg[7m^H[27ml[7m^H[27mgit log --a[7m^H^H^H^H^H^H^H^H^H^H^Hc^H[27mgit log --grep="I[7m^H^H^H^H^H^H^H^H^H^H^H^H^H^H^H^H^H[27mgit log [m [32m[m[32mfttvllcIllccmcmtcmptescltdvcvmcccglgaI[7m^H^H^H^H[27ml[7m^H^H^H^H^H[27ml[7m^H[27mg[7m^H[27mgit add .[m[41m[7m^M[27m[m[m
+[32m+[m[32m[7m^M[27mysadmin@hpc-csc415-server17:~/vm-csc415/exercise5[7m^G[27m(base) [sysadmin@hpc-csc415-server17 exercise5]$ git i[7m^H^H^H^H^Hv[27mi [m [32m[m[32mif[7m^H[27mt[7m^H^H^H^H[27mt[7m^H^H^H^H^H^H^H^H^H^H^H^H^H^H^H^H^H[27mv[7m^H[27ml[7m^H[27ml[7m^H[27mgit c[7m^H[27mlog --grep="I[7m^H^H^H^H^H^H^H^H^H^H^H^H^H^H^H^H^Hc^H[27mgit log --autho[m [32m[m[32mifttvllcI[7m^H^H^H^H^Hu^H^H^H^H^H^H^H[27ml[7m^H^H^H^H^H[27ml[7m^H[27mgit commit -m "Initial commit"[m[41m[7m^M[27m[m[m
+[32m+[m[32m[7m^M[27m[master (root-commit) cf3777e] Initial commit[m[41m[7m^M[27m[m[m
+[32m+[m[32m Committer: System Administrator <sysadmin@hpc-csc415-server17.hpc.tcnj.edu>[m[41m[7m^M[27m[m[m
+[32m+[m[32mYour name and email address were configured automatically based[m[41m[7m^M[27m[m[m
+[32m+[m[32mon your username and hostname. Please check that they are accurate.[m[41m[7m^M[27m[m[m
+[32m+[m[32mYou can suppress this message by setting them explicitly. Run the[m[41m[7m^M[27m[m[m
+[32m+[m[32mfollowing command and follow the instructions in your editor to edit[m[41m[7m^M[27m[m[m
+[32m+[m[32myour configuration file:[m[41m[7m^M[27m[m[m
+[32m+[m[41m[7m^M[27m[m[m
+:[K[K[?1l>]0;sysadmin@hpc-csc415-server17:~/vm-csc415/exercise5[?2004h(base) [sysadmin@hpc-csc415-server17 exercise5]$ 
+[?2004l]0;sysadmin@hpc-csc415-server17:~/vm-csc415/exercise5[?2004h(base) [sysadmin@hpc-csc415-server17 exercise5]$ git diffadd first_file.txt[12Pstatus[5Pcleargit diff first_file.txt third_file.txtclear[Kgit statusadd first_file.txtdiff[K[Kg[Kclear
+[?2004l[H[2J[3J]0;sysadmin@hpc-csc415-server17:~/vm-csc415/exercise5[?2004h(base) [sysadmin@hpc-csc415-server17 exercise5]$ git status
+[?2004lOn branch master
+Changes to be committed:
+  (use "git restore --staged <file>..." to unstage)
+	[32mmodified:   first_file.txt[m
+
+Changes not staged for commit:
+  (use "git add <file>..." to update what will be committed)
+  (use "git restore <file>..." to discard changes in working directory)
+	[31mmodified:   ex5git.txt[m
+	[31mmodified:   ex5git2.txt[m
+	[31mmodified:   third_file.txt[m
+
+]0;sysadmin@hpc-csc415-server17:~/vm-csc415/exercise5[?2004h(base) [sysadmin@hpc-csc415-server17 exercise5]$ git diff --staged
+[?2004l[?1h=[1mdiff --git a/first_file.txt b/first_file.txt[m[m
+[1mindex 4410ed4..863a746 100644[m[m
+[1m--- a/first_file.txt[m[m
+[1m+++ b/first_file.txt[m[m
+[36m@@ -1 +1 @@[m[m
+[31m-This is my first file.[m[m
+[32m+[m[32mThis is the first file that I added.[m[m
+[K[?1l>]0;sysadmin@hpc-csc415-server17:~/vm-csc415/exercise5[?2004h(base) [sysadmin@hpc-csc415-server17 exercise5]$ git -[Ks[Kdiff --cached
+[?2004l[?1h=[1mdiff --git a/first_file.txt b/first_file.txt[m[m
+[1mindex 4410ed4..863a746 100644[m[m
+[1m--- a/first_file.txt[m[m
+[1m+++ b/first_file.txt[m[m
+[36m@@ -1 +1 @@[m[m
+[31m-This is my first file.[m[m
+[32m+[m[32mThis is the first file that I added.[m[m
+[K[?1l>]0;sysadmin@hpc-csc415-server17:~/vm-csc415/exercise5[?2004h(base) [sysadmin@hpc-csc415-server17 exercise5]$ gutt [K[K[K[Ko[Kit add third-[K_file.txt
+[?2004l]0;sysadmin@hpc-csc415-server17:~/vm-csc415/exercise5[?2004h(base) [sysadmin@hpc-csc415-server17 exercise5]$ git add third_file.txt[5Pdiff --cachedstagedcachedadd third_file.txt[5Pdiff --cachedstaged
+[?2004l[?1h=[1mdiff --git a/first_file.txt b/first_file.txt[m[m
+[1mindex 4410ed4..863a746 100644[m[m
+[1m--- a/first_file.txt[m[m
+[1m+++ b/first_file.txt[m[m
+[36m@@ -1 +1 @@[m[m
+[31m-This is my first file.[m[m
+[32m+[m[32mThis is the first file that I added.[m[m
+[1mdiff --git a/third_file.txt b/third_file.txt[m[m
+[1mindex 87d495b..4c6f8f2 100644[m[m
+[1m--- a/third_file.txt[m[m
+[1m+++ b/third_file.txt[m[m
+[36m@@ -1 +1 @@[m[m
+[31m-This is the third file.[m[m
+[32m+[m[32mThis is the third file. Git is really useful.[m[m
+[K[?1l>]0;sysadmin@hpc-csc415-server17:~/vm-csc415/exercise5[?2004h(base) [sysadmin@hpc-csc415-server17 exercise5]$ git commit -m "Minor text edits"
+[?2004l[master 3ff7a6a] Minor text edits
+ Committer: System Administrator <sysadmin@hpc-csc415-server17.hpc.tcnj.edu>
+Your name and email address were configured automatically based
+on your username and hostname. Please check that they are accurate.
+You can suppress this message by setting them explicitly. Run the
+following command and follow the instructions in your editor to edit
+your configuration file:
+
+    git config --global --edit
+
+After doing this, you may fix the identity used for this commit with:
+
+    git commit --amend --reset-author
+
+ 2 files changed, 2 insertions(+), 2 deletions(-)
+]0;sysadmin@hpc-csc415-server17:~/vm-csc415/exercise5[?2004h(base) [sysadmin@hpc-csc415-server17 exercise5]$ git status
+[?2004lOn branch master
+Changes not staged for commit:
+  (use "git add <file>..." to update what will be committed)
+  (use "git restore <file>..." to discard changes in working directory)
+	[31mmodified:   ex5git.txt[m
+	[31mmodified:   ex5git2.txt[m
+
+no changes added to commit (use "git add" and/or "git commit -a")
+]0;sysadmin@hpc-csc415-server17:~/vm-csc415/exercise5[?2004h(base) [sysadmin@hpc-csc415-server17 exercise5]$ git status
+[?2004lOn branch master
+Changes not staged for commit:
+  (use "git add <file>..." to update what will be committed)
+  (use "git restore <file>..." to discard changes in working directory)
+	[31mmodified:   ex5git.txt[m
+	[31mmodified:   ex5git2.txt[m
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+	[31mfile_to_delete1.txt[m
+	[31mfile_to_delete2.txt[m
+
+no changes added to commit (use "git add" and/or "git commit -a")
+]0;sysadmin@hpc-csc415-server17:~/vm-csc415/exercise5[?2004h(base) [sysadmin@hpc-csc415-server17 exercise5]$ add d[Kfile_to_delt[Kete1.txt fle[K[Kile_to_delete2.txt
+[?2004lbash: add: command not found
+]0;sysadmin@hpc-csc415-server17:~/vm-csc415/exercise5[?2004h(base) [sysadmin@hpc-csc415-server17 exercise5]$ add file_to_delete1.txt file_to_delete2.txt[1@g[1@i[1@t[1@ 
+[?2004l]0;sysadmin@hpc-csc415-server17:~/vm-csc415/exercise5[?2004h(base) [sysadmin@hpc-csc415-server17 exercise5]$ git add file_to_delete1.txt file_to_delete2.txt[4P[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Cgit status[K
+[?2004lOn branch master
+Changes to be committed:
+  (use "git restore --staged <file>..." to unstage)
+	[32mnew file:   file_to_delete1.txt[m
+	[32mnew file:   file_to_delete2.txt[m
+
+Changes not staged for commit:
+  (use "git add <file>..." to update what will be committed)
+  (use "git restore <file>..." to discard changes in working directory)
+	[31mmodified:   ex5git.txt[m
+	[31mmodified:   ex5git2.txt[m
+
+]0;sysadmin@hpc-csc415-server17:~/vm-csc415/exercise5[?2004h(base) [sysadmin@hpc-csc415-server17 exercise5]$ git commti[K[Kit 0m[K[K-m "Add file [Ks to delete sooo[Kn"
+[?2004l[master f606341] Add files to delete soon
+ Committer: System Administrator <sysadmin@hpc-csc415-server17.hpc.tcnj.edu>
+Your name and email address were configured automatically based
+on your username and hostname. Please check that they are accurate.
+You can suppress this message by setting them explicitly. Run the
+following command and follow the instructions in your editor to edit
+your configuration file:
+
+    git config --global --edit
+
+After doing this, you may fix the identity used for this commit with:
+
+    git commit --amend --reset-author
+
+ 2 files changed, 0 insertions(+), 0 deletions(-)
+ create mode 100644 file_to_delete1.txt
+ create mode 100644 file_to_delete2.txt
+]0;sysadmin@hpc-csc415-server17:~/vm-csc415/exercise5[?2004h(base) [sysadmin@hpc-csc415-server17 exercise5]$ git commit -m "Add files to delete soon"status[K
+[?2004lOn branch master
+Changes not staged for commit:
+  (use "git add/rm <file>..." to update what will be committed)
+  (use "git restore <file>..." to discard changes in working directory)
+	[31mmodified:   ex5git.txt[m
+	[31mmodified:   ex5git2.txt[m
+	[31mdeleted:    file_to_delete1.txt[m
+
+no changes added to commit (use "git add" and/or "git commit -a")
+]0;sysadmin@hpc-csc415-server17:~/vm-csc415/exercise5[?2004h(base) [sysadmin@hpc-csc415-server17 exercise5]$ git m[Krm file_to_delete2.txt [C[1P[1@1
+[?2004lrm 'file_to_delete1.txt'
+]0;sysadmin@hpc-csc415-server17:~/vm-csc415/exercise5[?2004h(base) [sysadmin@hpc-csc415-server17 exercise5]$ git rm file_to_delete1.txt status[K
+[?2004lOn branch master
+Changes to be committed:
+  (use "git restore --staged <file>..." to unstage)
+	[32mdeleted:    file_to_delete1.txt[m
+
+Changes not staged for commit:
+  (use "git add <file>..." to update what will be committed)
+  (use "git restore <file>..." to discard changes in working directory)
+	[31mmodified:   ex5git.txt[m
+	[31mmodified:   ex5git2.txt[m
+
+]0;sysadmin@hpc-csc415-server17:~/vm-csc415/exercise5[?2004h(base) [sysadmin@hpc-csc415-server17 exercise5]$ git commit -m "Delete first file"
+[?2004l[master 4e117b7] Delete first file
+ Committer: System Administrator <sysadmin@hpc-csc415-server17.hpc.tcnj.edu>
+Your name and email address were configured automatically based
+on your username and hostname. Please check that they are accurate.
+You can suppress this message by setting them explicitly. Run the
+following command and follow the instructions in your editor to edit
+your configuration file:
+
+    git config --global --edit
+
+After doing this, you may fix the identity used for this commit with:
+
+    git commit --amend --reset-author
+
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+ delete mode 100644 file_to_delete1.txt
+]0;sysadmin@hpc-csc415-server17:~/vm-csc415/exercise5[?2004h(base) [sysadmin@hpc-csc415-server17 exercise5]$ go[Kit status
+[?2004lOn branch master
+Changes not staged for commit:
+  (use "git add <file>..." to update what will be committed)
+  (use "git restore <file>..." to discard changes in working directory)
+	[31mmodified:   ex5git.txt[m
+	[31mmodified:   ex5git2.txt[m
+
+no changes added to commit (use "git add" and/or "git commit -a")
+]0;sysadmin@hpc-csc415-server17:~/vm-csc415/exercise5[?2004h(base) [sysadmin@hpc-csc415-server17 exercise5]$ git rm file_to+[K_delete2.txt 
+[?2004lrm 'file_to_delete2.txt'
+]0;sysadmin@hpc-csc415-server17:~/vm-csc415/exercise5[?2004h(base) [sysadmin@hpc-csc415-server17 exercise5]$ git status
+[?2004lOn branch master
+Changes to be committed:
+  (use "git restore --staged <file>..." to unstage)
+	[32mdeleted:    file_to_delete2.txt[m
+
+Changes not staged for commit:
+  (use "git add <file>..." to update what will be committed)
+  (use "git restore <file>..." to discard changes in working directory)
+	[31mmodified:   ex5git.txt[m
+	[31mmodified:   ex5git2.txt[m
+
+]0;sysadmin@hpc-csc415-server17:~/vm-csc415/exercise5[?2004h(base) [sysadmin@hpc-csc415-server17 exercise5]$ git commit -m "Delete second file"
+[?2004l[master b4e0b41] Delete second file
+ Committer: System Administrator <sysadmin@hpc-csc415-server17.hpc.tcnj.edu>
+Your name and email address were configured automatically based
+on your username and hostname. Please check that they are accurate.
+You can suppress this message by setting them explicitly. Run the
+following command and follow the instructions in your editor to edit
+your configuration file:
+
+    git config --global --edit
+
+After doing this, you may fix the identity used for this commit with:
+
+    git commit --amend --reset-author
+
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+ delete mode 100644 file_to_delete2.txt
+]0;sysadmin@hpc-csc415-server17:~/vm-csc415/exercise5[?2004h(base) [sysadmin@hpc-csc415-server17 exercise5]$ git staut[K[Ktus
+[?2004lOn branch master
+Changes not staged for commit:
+  (use "git add <file>..." to update what will be committed)
+  (use "git restore <file>..." to discard changes in working directory)
+	[31mmodified:   ex5git.txt[m
+	[31mmodified:   ex5git2.txt[m
+
+no changes added to commit (use "git add" and/or "git commit -a")
+]0;sysadmin@hpc-csc415-server17:~/vm-csc415/exercise5[?2004h(base) [sysadmin@hpc-csc415-server17 exercise5]$ git statuscommit -m "Delete second file"status[K
+[?2004lOn branch master
+Changes not staged for commit:
+  (use "git add/rm <file>..." to update what will be committed)
+  (use "git restore <file>..." to discard changes in working directory)
+	[31mmodified:   ex5git.txt[m
+	[31mmodified:   ex5git2.txt[m
+	[31mdeleted:    first_file.txt[m
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+	[31mprimary_file.txt[m
+
+no changes added to commit (use "git add" and/or "git commit -a")
+]0;sysadmin@hpc-csc415-server17:~/vm-csc415/exercise5[?2004h(base) [sysadmin@hpc-csc415-server17 exercise5]$ add pr[K[K[K[K[K[Kgit add primary_file
+[?2004lfatal: pathspec 'primary_file' did not match any files
+]0;sysadmin@hpc-csc415-server17:~/vm-csc415/exercise5[?2004h(base) [sysadmin@hpc-csc415-server17 exercise5]$ git add primary_file.txt
+[?2004l]0;sysadmin@hpc-csc415-server17:~/vm-csc415/exercise5[?2004h(base) [sysadmin@hpc-csc415-server17 exercise5]$ git add primary_file.txt[K[10Pstatuscommit -m "Delete second file"status[Krm file_to_delete2.txt [1P[1P[1P[1P[1P[1P[1P[1P[1P[1P[1P[1P[1P[1@r[1@s[1@t[1@_[1@f[1@i[1@l[1@e
+[?2004lrm 'first_file.txt'
+]0;sysadmin@hpc-csc415-server17:~/vm-csc415/exercise5[?2004h(base) [sysadmin@hpc-csc415-server17 exercise5]$ git rm first_file.txt add primary_file.txt[K[10Pstatus
+[?2004lOn branch master
+Changes to be committed:
+  (use "git restore --staged <file>..." to unstage)
+	[32mrenamed:    first_file.txt -> primary_file.txt[m
+
+Changes not staged for commit:
+  (use "git add <file>..." to update what will be committed)
+  (use "git restore <file>..." to discard changes in working directory)
+	[31mmodified:   ex5git.txt[m
+	[31mmodified:   ex5git2.txt[m
+
+]0;sysadmin@hpc-csc415-server17:~/vm-csc415/exercise5[?2004h(base) [sysadmin@hpc-csc415-server17 exercise5]$ git mv second_file.txt secondary_file.txt
+[?2004l]0;sysadmin@hpc-csc415-server17:~/vm-csc415/exercise5[?2004h(base) [sysadmin@hpc-csc415-server17 exercise5]$ git status
+[?2004lOn branch master
+Changes to be committed:
+  (use "git restore --staged <file>..." to unstage)
+	[32mrenamed:    first_file.txt -> primary_file.txt[m
+	[32mrenamed:    second_file.txt -> secondary_file.txt[m
+
+Changes not staged for commit:
+  (use "git add <file>..." to update what will be committed)
+  (use "git restore <file>..." to discard changes in working directory)
+	[31mmodified:   ex5git.txt[m
+	[31mmodified:   ex5git2.txt[m
+
+]0;sysadmin@hpc-csc415-server17:~/vm-csc415/exercise5[?2004h(base) [sysadmin@hpc-csc415-server17 exercise5]$ cd [K[K[Kmkdir first_folder
+[?2004l]0;sysadmin@hpc-csc415-server17:~/vm-csc415/exercise5[?2004h(base) [sysadmin@hpc-csc415-server17 exercise5]$ mkdir first_folder[8Pgit status
+[?2004lOn branch master
+Changes to be committed:
+  (use "git restore --staged <file>..." to unstage)
+	[32mrenamed:    first_file.txt -> primary_file.txt[m
+	[32mrenamed:    second_file.txt -> secondary_file.txt[m
+
+Changes not staged for commit:
+  (use "git add/rm <file>..." to update what will be committed)
+  (use "git restore <file>..." to discard changes in working directory)
+	[31mmodified:   ex5git.txt[m
+	[31mmodified:   ex5git2.txt[m
+	[31mdeleted:    third_file.txt[m
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+	[31mfirst_folder/[m
+
+]0;sysadmin@hpc-csc415-server17:~/vm-csc415/exercise5[?2004h(base) [sysadmin@hpc-csc415-server17 exercise5]$ git status[Ks
+[?2004lOn branch master
+Changes to be committed:
+  (use "git restore --staged <file>..." to unstage)
+	[32mrenamed:    first_file.txt -> primary_file.txt[m
+	[32mrenamed:    second_file.txt -> secondary_file.txt[m
+
+Changes not staged for commit:
+  (use "git add/rm <file>..." to update what will be committed)
+  (use "git restore <file>..." to discard changes in working directory)
+	[31mmodified:   ex5git.txt[m
+	[31mmodified:   ex5git2.txt[m
+	[31mdeleted:    third_file.txt[m
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+	[31mfirst_folder/[m
+
+]0;sysadmin@hpc-csc415-server17:~/vm-csc415/exercise5[?2004h(base) [sysadmin@hpc-csc415-server17 exercise5]$ git statusmkdir first_folder[8Pgit statusmkdir first_folder[8Pgit status[Kg[Kgit mv secondary_file.txt i[Kfirst_folder
+[?2004l]0;sysadmin@hpc-csc415-server17:~/vm-csc415/exercise5[?2004h(base) [sysadmin@hpc-csc415-server17 exercise5]$ git mv secondary_file.txt first_folder[Kgit mv secondary_file.txt first_folder/secondary_file.txt
+[?2004lfatal: bad source, source=secondary_file.txt, destination=first_folder/secondary_file.txt
+]0;sysadmin@hpc-csc415-server17:~/vm-csc415/exercise5[?2004h(base) [sysadmin@hpc-csc415-server17 exercise5]$ git mv secondary_file.txt first_folder/secondary_file.txt[Kstatus[Kmkdir first_folder[8Pgit status
+[?2004lOn branch master
+Changes to be committed:
+  (use "git restore --staged <file>..." to unstage)
+	[32mrenamed:    second_file.txt -> first_folder/secondary_file.txt[m
+	[32mrenamed:    first_file.txt -> primary_file.txt[m
+
+Changes not staged for commit:
+  (use "git add/rm <file>..." to update what will be committed)
+  (use "git restore <file>..." to discard changes in working directory)
+	[31mmodified:   ex5git.txt[m
+	[31mmodified:   ex5git2.txt[m
+	[31mdeleted:    third_file.txt[m
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+	[31mfirst_folder/exercise5[m
+
+]0;sysadmin@hpc-csc415-server17:~/vm-csc415/exercise5[?2004h(base) [sysadmin@hpc-csc415-server17 exercise5]$ git statusmv secondary_file.txt first_folder/secondary_file.txt[Kstatus[Kmv secondary_file.txt first_folderstatus[Kmkdir first_folder[8Pgit statusmv secondary_file.txt first_folder/secondary_file.txtstatus[Kmv secondary_file.txt first_folder/secondary_file.txt[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[Ktjh[K[Khird_file.xt[K[Ktct[K[Kxt t[Kfirst_folder/third_file.txt
+[?2004l]0;sysadmin@hpc-csc415-server17:~/vm-csc415/exercise5[?2004h(base) [sysadmin@hpc-csc415-server17 exercise5]$ git mv third_file.txt first_folder/third_file.txtstatus[Kmv secondary_file.txt first_folder/secondary_file.txtstatus[K
+[?2004lOn branch master
+Changes to be committed:
+  (use "git restore --staged <file>..." to unstage)
+	[32mrenamed:    second_file.txt -> f

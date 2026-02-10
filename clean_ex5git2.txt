@@ -1,0 +1,598 @@
+Script started on 2026-02-10 11:43:12-05:00 [TERM="xterm-256color" TTY="/dev/pts/3" COLUMNS="120" LINES="30"]
+K(base)m[sysadmin@hpc-csc415-server17sexercise5]$sgit2inKitbase) [sysadmin@hpc-csc415-server17 exercise5]$ vi 13@8Pll3Pvi3@3PviC1K1Psecond_file.txt
+33mhint: Using 'master' as the name for the initial branch. This default branch namem
+33mhint: is subject to change. To configure the initial branch name to use in allm
+33mhint: of your new repositories, which will suppress this warning, call:m
+33mhint:m
+33mhint:	git config --global init.defaultBranch <name>m
+33mhint:m
+33mhint: Names commonly chosen instead of 'master' are 'main', 'trunk' andm
+33mhint: 'development'. The just-created branch can be renamed via this command:m
+33mhint:m
+33mhint:	git branch -m <name>m
+Initialized empty Git repository in /home/sysadmin/vm-csc415/exercise5/.git/
+0;sysadmin@hpc-csc415-server17:~/vm-csc415/exercise5?2004h(base) [sysadmin@hpc-csc415-server17 exercise5]$ vit13@8Pll6P1Pgit-c1cgitr3Pl5P5P3@3P3@3@8Pvllc92Pl6P9@9P7Pp1Pc9ll4P3P2P3P3P5P9P2P6Pgitcgicgitr3P6P6Pgitgaddc.nfigal1commit"
+0;sysadmin@hpc-csc415-server17:~/vm-csc415/exercise5?2004h(base) [sysadmin@hpc-csc415-server17 exercise5]$ givi113@8Pll6P1Pgit-c1cgitr3P6Pgitgcommitf-mt"Initialicommit"
+[master (root-commit) cf3777e] Initial commit
+ Committer: System Administrator <sysadmin@hpc-csc415-server17.hpc.tcnj.edu>
+Your name and email address were configured automatically based
+on your username and hostname. Please check that they are accurate.
+You can suppress this message by setting them explicitly. Run the
+following command and follow the instructions in your editor to edit
+your configuration file:
+
+    git config --global --edit
+
+After doing this, you may fix the identity used for this commit with:
+
+    git commit --amend --reset-author
+
+ 3 files changed, 279 insertions(+)
+ create mode 100644 ex5git.txt
+ create mode 100644 ex5git2.txt
+ create mode 100644 first_file.txt
+0;sysadmin@hpc-csc415-server17:~/vm-csc415/exercise5?2004h(base) [sysadmin@hpc-csc415-server17 exercise5]$ gitvi1110Pgivi113@8Pll6P1Pgit-c1cgitrl5PllogKit--m""Initialccommit"
+33mcommit cf3777ea847eb2ad179dc75abcae0dc22645b468m33m (m1;36mHEADm33m -> m1;32mmasterm33m)mm
+Author: System Administrator <sysadmin@hpc-csc415-server17.hpc.tcnj.edu>m
+Date:	Tue Feb 10 11:45:07 2026 -0500m
+m
+    Initial commitm
+K?1l0;sysadmin@hpc-csc415-server17:~/vm-csc415/exercise5?2004h(base) [sysadmin@hpc-csc415-server17 exercise5]$ gitvi113@8Pll6P1Pgit-c1cgitrl5Pallogp-no5""Initialccommit"
+33mcommit cf3777ea847eb2ad179dc75abcae0dc22645b468m33m (m1;36mHEADm33m -> m1;32mmasterm33m)mm
+Author: System Administrator <sysadmin@hpc-csc415-server17.hpc.tcnj.edu>m
+Date:	Tue Feb 10 11:45:07 2026 -0500m
+m
+    Initial commitm
+K?1l0;sysadmin@hpc-csc415-server17:~/vm-csc415/exercise5?2004h(base) [sysadmin@hpc-csc415-server17 exercise5]$ git vi113@8Pll6P1Pgit-c1cgitr3Pl5P5P3@3P3P5P9P2P6Pgitgllogp--since=2019-01-01it"
+33mcommit cf3777ea847eb2ad179dc75abcae0dc22645b468m33m (m1;36mHEADm33m -> m1;32mmasterm33m)mm
+Author: System Administrator <sysadmin@hpc-csc415-server17.hpc.tcnj.edu>m
+Date:	Tue Feb 10 11:45:07 2026 -0500m
+m
+    Initial commitm
+K?1l0;sysadmin@hpc-csc415-server17:~/vm-csc415/exercise5?2004h(base) [sysadmin@hpc-csc415-server17 exercise5]$ git lvi113@8Pll6P1Pgit-c1cgitr3Pl9P2P6Pgitgllogp--until=2019-01-01it"
+K?1l0;sysadmin@hpc-csc415-server17:~/vm-csc415/exercise5?2004h(base) [sysadmin@hpc-csc415-server17 exercise5]$ git lvi113@8Pll6P1Pgit-c1cgitrlogg--1Pauthor="System"
+33mcommit cf3777ea847eb2ad179dc75abcae0dc22645b468m33m (m1;36mHEADm33m -> m1;32mmasterm33m)mm
+Author: 1;31mSystemm Administrator <sysadmin@hpc-csc415-server17.hpc.tcnj.edu>m
+Date:	Tue Feb 10 11:45:07 2026 -0500m
+m
+    Initial commitm
+K?1l0;sysadmin@hpc-csc415-server17:~/vm-csc415/exercise5?2004h(base) [sysadmin@hpc-csc415-server17 exercise5]$ git lvi113@8Pll6P1Pgit-c12Plogm--grep="2PInit"t"
+33mcommit cf3777ea847eb2ad179dc75abcae0dc22645b468m33m (m1;36mHEADm33m -> m1;32mmasterm33m)mm
+Author: System Administrator <sysadmin@hpc-csc415-server17.hpc.tcnj.edu>m
+Date:	Tue Feb 10 11:45:07 2026 -0500m
+m
+    1;31mInitmial commitm
+K?1l0;sysadmin@hpc-csc415-server17:~/vm-csc415/exercise5?2004h(base) [sysadmin@hpc-csc415-server17 exercise5]$ git log --grep="Ini1111PBugfix"
+K?1l0;sysadmin@hpc-csc415-server17:~/vm-csc415/exercise5?2004h(base) [sysadmin@hpc-csc415-server17 exercise5]$ git logvi113@8Pll6P1Pgit-c12P12Pc12Pc1218P1Pll3P3@8P3PviC110PgitolKgit-logvi113@8Pll6P1Pg18P1Pll3PviC1P13@8Pll6P1Pgit-c1cgitrl5cgitr1P1218P1Plll3PviC110PgitolKgit-logvi10PgitoiniKgitKtaddoKsecond_file.txt
+0;sysadmin@hpc-csc415-server17:~/vm-csc415/exercise5?2004h(base) [sysadmin@hpc-csc415-server17 exercise5]$ git log --grep="2PInitKstatus
+On0branch master
+Changes to be committed:
+  (use "git restore --staged <file>..." to unstage)
+	32mnew file:   second_file.txtm
+
+Changes not staged for commit:
+  (use "git add <file>..." to update what will be committed)
+  (use "git restore <file>..." to discard changes in working directory)
+	31mmodified:   ex5git.txtm
+	31mmodified:   ex5git2.txtm
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+	31mthird_file.txtm
+
+0;sysadmin@hpc-csc415-server17:~/vm-csc415/exercise5?2004h(base) [sysadmin@hpc-csc415-server17 exercise5]$ git addtsecon111111Pthird_file.txt
+0;sysadmin@hpc-csc415-server17:~/vm-csc415/exercise5?2004h(base) [sysadmin@hpc-csc415-server17 exercise5]$ git 12Plogta1PloKgita12Pstatus_file.txt"
+On0branch master
+Changes to be committed:
+  (use "git restore --staged <file>..." to unstage)
+	32mnew file:   second_file.txtm
+	32mnew file:   third_file.txtm
+
+Changes not staged for commit:
+  (use "git add <file>..." to update what will be committed)
+  (use "git restore <file>..." to discard changes in working directory)
+	31mmodified:   ex5git.txtm
+	31mmodified:   ex5git2.txtm
+
+0;sysadmin@hpc-csc415-server17:~/vm-csc415/exercise5?2004h(base) [sysadmin@hpc-csc415-server17 exercise5]$ git 12Plogtacommit--m""Initialccommi11111111111111PAdded"second"and"third"file"
+[master 9516747] Added second and third file
+ Committer: System Administrator <sysadmin@hpc-csc415-server17.hpc.tcnj.edu>
+Your name and email address were configured automatically based
+on your username and hostname. Please check that they are accurate.
+You can suppress this message by setting them explicitly. Run the
+following command and follow the instructions in your editor to edit
+your configuration file:
+
+    git config --global --edit
+
+After doing this, you may fix the identity used for this commit with:
+
+    git commit --amend --reset-author
+
+ 2 files changed, 2 insertions(+)
+ create mode 100644 second_file.txt
+ create mode 100644 third_file.txt
+0;sysadmin@hpc-csc415-server17:~/vm-csc415/exercise5?2004h(base) [sysadmin@hpc-csc415-server17 exercise5]$ git statusK-m "Added second and third file"
+On0branch master
+Changes not staged for commit:
+  (use "git add <file>..." to update what will be committed)
+  (use "git restore <file>..." to discard changes in working directory)
+	31mmodified:   ex5git.txtm
+	31mmodified:   ex5git2.txtm
+
+no changes added to commit (use "git add" and/or "git commit -a")
+0;sysadmin@hpc-csc415-server17:~/vm-csc415/exercise5?2004h(base) [sysadmin@hpc-csc415-server17 exercise5]$ git sKgittstatusml"Addedosecond andrthirdefile"
+On0branch master
+Changes not staged for commit:
+  (use "git add <file>..." to update what will be committed)
+  (use "git restore <file>..." to discard changes in working directory)
+	31mmodified:   ex5git.txtm
+	31mmodified:   ex5git2.txtm
+	31mmodified:   first_file.txtm
+
+no changes added to commit (use "git add" and/or "git commit -a")
+0;sysadmin@hpc-csc415-server17:~/vm-csc415/exercise5?2004h(base) [sysadmin@hpc-csc415-server17 exercise5]$ git diff
+1mdiff --git a/ex5git.txt b/ex5git.txtmm
+1mindex 4172009..4c430cd 100644mm
+1m--- a/ex5git.txtmm
+1m+++ b/ex5git.txtmm
+36m@@ -261,4 +261,108 @@m mno changes added to commit (use "git add" and/or "git commit -a")mm
+ 33mhint: 'development'. The just-created branch can be renamed via this command:mmm
+ 33mhint:mmm
+ 33mhint:  git branch -m <name>mmm
+31m-Initialized empty Git repository in /home/sysadmin/vm-csc415mm
+\ No newline at end of filemm
+32m+m32mInitialized empty Git repository in /home/sysadmin/vm-csc415/exercise5/.git/m41m7m^M27mmm
+32m+m32mysadmin@hpc-csc415-server17:~/vm-csc415/exercise57m^G27m(base) [sysadmin@hpc-csc415-server17 exercise5]$ vi f7m^H27mt7m^H^H^H^H27mt7m^H^H^H^H^H^H^H^H^H^H^H^H^H^H^H^H^H27mv7m^H27ml7m^H27ml7m^H27mgit commit -m "Second comm32mm32mfttvll7m^H^H^H^H^H^H^H^H^H^H^H^H^H^H^H^H^H^H^H^H^H27mc7m^H27mlog --grep="I7m^H^H^H^H^H^H^H^H^H^H^H^H^H^H^H^H^H27mgit l7m^H^H^H^H^H27ml7m^H27mc7m^H27mc7m^H27mm7m^H^H^H^H^H^H^H^H^H^H^H27mc7m^H27mm7m^H^H^H^H^H^H^H^H^H^H^H27mt7m^H^H^H^H^H^H^H^H^H^H^H^27mm32mm32mfttvllcIllccmcmt7m^H^H^H^H^H27mc7m^H27m1mc0mp7m^H^H^H^H^H^H^H27mt7m^H27me7m^H27ms7m^H^H^H^H^H^H^H^H^H^H^H27mc7m^H^H^H^H^H^H^H^H^H^H^H27ml7m^H27mt7m^H27m1mc0md7m^H^H^H^H^H^H^H27mc7m^H27mv7m^H^H^H^H^H^H^H^H^H^H^H^H^H^H^H^H27mm7m^H27mc7m^H^H^H^H^H^H^H^H^H^H^Hm^H27mc7m^H^H^H^H^H^H^H^H^H^H^H27mscm32mm32mfttvllcIllccmcmtcptescltdcvmcc7m^H^H27mc7m^H27mg7m^H27ml7m^H27mgit log --a7m^H^H^H^H^H^H^H^H^H^H^Hc^H27mgit log --grep="I7m^H^H^H^H^H^H^H^H^H^H^H^H^H^H^H^H^Hc^H27mgit l7m^H^H^H^H^H27ml7m^H27mg7m^H27mgit add .m41m7m^M27mmm
+32m+m32m7m^M27mysadmin@hpc-csc415-server17:~/vm-csc415/exercise57m^G27m(base) [sysadmin@hpc-csc415-server17 exercise5]$ git i7m^H^H^H^H^Hv27mi f7m^H27mt7m^H^H^H^H27mt7m^H^H^H^H^H^H^H^H^H^H^H^H^H^H^H^H^H27mv7m^H27mscript ex5gitm32mm32mifttv7m^H^H^H^H^H^H^H^H^H^H^H^H^H27ml7m^H27ml7m^H27mgit c7m^H27mlog --grep="I7m^H^H^H^H^H^H^H^H^H^H^H^H^H^H^H^H^H27mgit l7m^H^H^H^H^H27ml7m^H27mgit commit -m "Initial commit"m41m7m^M27mmm
+32m+m32m7m^M27m[master (root-commit) cf3777e] Initial commitm41m7m^M27mmm
+32m+m32m Committer: System Administrator <sysadmin@hpc-csc415-server17.hpc.tcnj.edu>m41m7m^M27mmm
+32m+m32mYour name and email address were configured automatically basedm41m7m^M27mmm
+32m+m32mon your username and hostname. Please check that they are accurate.m41m7m^M27mmm
+32m+m32mYou can suppress this message by setting them explicitly. Run them41m7m^M27mmm
+32m+m32mfollowing command and follow the instructions in your editor to editm41m7m^M27mmm
+32m+m32myour configuration file:m41m7m^M27mmm
+32m+m41m7m^M27mmm
+32m+m32m    git config --global --editm41m7m^M27mmm
+32m+m41m7m^M27mmm
+32m+m32mAfter doing this, you may fix the identity used for this commit with:m41m7m^M27mmm
+32m+m41m7m^M27mmm
+32m+m32m    git commit --amend --reset-authorm41m7m^M27mmm
+32m+m41m7m^M27mmm
+32m+m32m 3 files changed, 279 insertions(+)m41m7m^M27mmm
+32m+m32m create mode 100644 ex5git.txtm41m7m^M27mmm
+32m+m32m create mode 100644 ex5git2.txtm41m7m^M27mmm
+32m+m32m create mode 100644 first_file.txtm41m7m^M27mmm
+32m+m32mysadmin@hpc-csc415-server17:~/vm-csc415/exercise57m^G27m(base) [sysadmin@hpc-csc415-server17 exercise5]$ git i7m^H^H^H^H^H27mvi f7m^H27mf7m^H^H^H^H27mgit i7m^H^H^H^H^H27mvi f7m^H27mt7m^H^H^H^H27mt7m^H^H^H^H^H^H^H^H^H^H^H^H^H27mm32mm32miffgiftt7m^H^H^H^H27mv7m^H27ml7m^H27ml7m^H27mgit c7m^H27mlog --grep="I7m^H^H^H^H^H^H^H^H^H^H^H^H^H^H^H^H^H27mgit l7m^H27mlogm41m7m^M27mmm
+32m+m32m7m^M^M27m33mcommit cf3777ea847eb2ad179dc75abcae0dc22645b468m33m (m1;36mHEADm33m -> m1;32mmasterm33m)mmm41m7m^M27mmm
+32m+m32mAuthor: System Administrator <sysadmin@hpc-csc415-server17.hpc.tcnj.edu>mm41m7m^M27mmm
+32m+m32mDate:	Tue Feb 10 11:45:07 2026 -0500mm41m7m^M27mmm
+32m+m32mmm41m7m^M27mmm
+32m+m32m    Initial commitmm41m7m^M27mmm
+32m+m32m7m^M27mysadmin@hpc-csc415-server17:~/vm-csc415/exercise57m^G27m(base) [sysadmin@hpc-csc415-server17 exercise5]$ git i7m^H^H^H^H^H27mvi f7m^H27mt7m^H^H^H^H27mt7m^H^H^H^H^H^H^H^H^H^H^H^H^H^H^H^H^H27mv7m^H27mscript ex5gitm32mm32mifttv7m^H^H^H^H^H^H^H^H^H^H^H^H^H27ml7m^H27ml7m^H27mgit c7m^H27mlog --grep="I7m^H^H^H^H^H^H^H^H^H^H^H^H^H^H^H^H^H27mgit l7m^H27mlog -n 5m41m7m^M27mmm
+32m+m32m7m^M^M27m33mcommit cf3777ea847eb2ad179dc75abcae0dc22645b468m33m (m1;36mHEADm33m -> m1;32mmasterm33m)mmm41m7m^M27mmm
+32m+m32mAuthor: System Administrator <sysadmin@hpc-csc415-server17.hpc.tcnj.edu>mm41m7m^M27mmm
+32m+m32mDate:	Tue Feb 10 11:45:07 2026 -0500mm41m7m^M27mmm
+32m+m32mmm41m7m^M27mmm
+32m+m32m    Initial commitmm41m7m^M27mmm
+K?1l0;sysadmin@hpc-csc415-server17:~/vm-csc415/exercise5?2004h(base)2[sysadmin@hpc-csc415-server17-exercise5]$ercise5]$ git i7m^H^H^H^H^H27mvi f7m^H27mt7m^H^H^H^H27mt7m^H^H^H^H^H^H^H^H^H^H^H^H^H^H^H^H^H27mv7m^H27mscript ex5gitm32mm32mifttv7m^H^H^H^H^H^H^H^H^H^H^H^H^H27ml7m^H27ml7m^H27mgit c7m^H27mlog --grep="I7m^H^H^H^H^H^H^H^H^H^H^H^H^H^H^H^H^H27mgit l7m^H^H^H^H^H27ml7m^H27mc7m^H27mc7m^H27mm7m^H^H^H^H^H^H^H^H^H^H^H27mc7m^H27mc7m^H^H^H^H^H^H^H^H^H^H^Hs^H27mc7m^H27mg7m^H27ml7m^H27mgit commit -m "Initial m:K
+0;sysadmin@hpc-csc415-server17:~/vm-csc415/exercise5?2004h(base) [sysadmin@hpc-csc415-server17 exercise5]$ git diff firstK_file.txt
+1mdiff --git a/first_file.txt b/first_file.txtmm
+1mindex 4410ed4..42bef48 100644mm
+1m--- a/first_file.txtmm
+1m+++ b/first_file.txtmm
+36m@@ -1 +1 @@mm
+31m-This is my first file.mm
+32m+m32mThis is my first file that I added.mm
+K?1l0;sysadmin@hpc-csc415-server17:~/vm-csc415/exercise5?2004h(base) [sysadmin@hpc-csc415-server17 exercise5]$ git diffKffirst_file.txt
+1mdiff --git a/first_file.txt b/first_file.txtmm
+1mindex 4410ed4..863a746 100644mm
+1m--- a/first_file.txtmm
+1m+++ b/first_file.txtmm
+36m@@ -1 +1 @@mm
+31m-This is my first file.mm
+32m+m32mThis is the first file that I added.mm
+K?1l0;sysadmin@hpc-csc415-server17:~/vm-csc415/exercise5?2004h(base) [sysadmin@hpc-csc415-server17 exercise5]$ git diffKffirst_file.txt thirdK_file.txt
+1mdiff --git a/first_file.txt b/first_file.txtmm
+1mindex 4410ed4..863a746 100644mm
+1m--- a/first_file.txtmm
+1m+++ b/first_file.txtmm
+36m@@ -1 +1 @@mm
+31m-This is my first file.mm
+32m+m32mThis is the first file that I added.mm
+1mdiff --git a/third_file.txt b/third_file.txtmm
+1mindex 87d495b..4c6f8f2 100644mm
+1m--- a/third_file.txtmm
+1m+++ b/third_file.txtmm
+36m@@ -1 +1 @@mm
+31m-This is the third file.mm
+32m+m32mThis is the third file. Git is really useful.mm
+K?1l0;sysadmin@hpc-csc415-server17:~/vm-csc415/exercise5?2004h(base) [sysadmin@hpc-csc415-server17 exercise5]$ clear
+H2J3J0;sysadmin@hpc-csc415-server17:~/vm-csc415/exercise5?2004h(base) [sysadmin@hpc-csc415-server17 exercise5]$ git status
+On0branch master
+Changes not staged for commit:
+  (use "git add <file>..." to update what will be committed)
+  (use "git restore <file>..." to discard changes in working directory)
+	31mmodified:   ex5git.txtm
+	31mmodified:   ex5git2.txtm
+	31mmodified:   first_file.txtm
+	31mmodified:   third_file.txtm
+
+no changes added to commit (use "git add" and/or "git commit -a")
+K(base)m[sysadmin@hpc-csc415-server17sexercise5]$sgotKit4Kitaadd first_file.txtcsc415-server17 exercise5]$
+0;sysadmin@hpc-csc415-server17:~/vm-csc415/exercise5?2004h(base) [sysadmin@hpc-csc415-server17 exercise5]$ git diff
+1mdiff --git a/ex5git.txt b/ex5git.txtmm
+1mindex 4172009..295d588 100644mm
+1m--- a/ex5git.txtmm
+1m+++ b/ex5git.txtmm
+36m@@ -261,4 +261,178 @@m mno changes added to commit (use "git add" and/or "git commit -a")mm
+ 33mhint: 'development'. The just-created branch can be renamed via this command:mmm
+ 33mhint:mmm
+ 33mhint:  git branch -m <name>mmm
+31m-Initialized empty Git repository in /home/sysadmin/vm-csc415mm
+\ No newline at end of filemm
+32m+m32mInitialized empty Git repository in /home/sysadmin/vm-csc415/exercise5/.git/m41m7m^M27mmm
+32m+m32mysadmin@hpc-csc415-server17:~/vm-csc415/exercise57m^G27m(base) [sysadmin@hpc-csc415-server17 exercise5]$ vi f7m^H27m1ms0mecond_file.txm32mm32mf7m^H^H^H^H^H^H^H^H^H^H^H^H^H^H27mt7m^H^H^H^H27mt7m^H^H^H^H^H^H^H^H^H^H^H^H^H^H^H^H^H27mv7m^H27ml7m^H27ml7m^H27mgit c7m^H27mlog --grep="I7m^H^H^H^H^H^H^H^H^H^H^H^H^H27mm32mm32mfttvllcI7m^H^H^H^Hc^H27mgit l7m^H^H^H^H^H27ml7m^H27mc7m^H27mc7m^H27mm7m^H^H^H^H^H^H^H^H^H^H^H27mc7m^H27mm7m^H^H^H^H^H^H^H^H^H^H^H27mt7m^H^H^H^H^H^H^H^H^H^H^H^H^H^H^H^H27mc7m^H27m1mv0mi .bash_m32mm32mfttvllcIllccmcmtc7m^H^H^H^H^H^Hb^H^H^H^Hl^H27mm7m^H27mcp7m^H^H^H^H^H^H^H27mt7m^H27me7m^H27ms7m^H^H^H^H^H^H^H^H^H^H^H27mc7m^H^H^H^H^H^H^H^H^H^H^H27ml7m^H27mt7m^H27m1mc0md7m^H^H^H^H^H^H^H27mmv test.txt m32mm32mfttvllcIllccmcmtcmptescltd7m^H^H^H^H^H^H^H^H^H^H^H^Hl^H27mv7m^H27mc7m^H27mv7m^H^H^H^H^H^H^H^H^H^H^H^H^H^H^H^H27mm7m^H27mc7m^H^H^H^H^H^H^H^H^H^H^H27mc7m^H^H^H^H^H^H^H^H^H^H^H27mscript ex5gm32mm32mfttvllcIllccmcmtcmptescltdvcvmcc7m^H^H^H^H^H^H^H^H^H^H^H27mc7m^H27mg7m^H27ml7m^H27mgit log --a7m^H^H^H^H^H^H^H^H^H^H^Hc^H27mgit log --grep="I7m^H^H^H^H^H^H^H^H^H^H^H^H^H^H^H^H^H27mgit log m32mm32mfttvllcIllccmcmtcmptescltdvcvmcccglgaI7m^H^H^H^H27ml7m^H^H^H^H^H27ml7m^H27mg7m^H27mgit add .m41m7m^M27mmm
+32m+m32m7m^M27mysadmin@hpc-csc415-server17:~/vm-csc415/exercise57m^G27m(base) [sysadmin@hpc-csc415-server17 exercise5]$ git i7m^H^H^H^H^Hv27mi m32mm32mif7m^H27mt7m^H^H^H^H27mt7m^H^H^H^H^H^H^H^H^H^H^H^H^H^H^H^H^H27mv7m^H27ml7m^H27ml7m^H27mgit c7m^H27mlog --grep="I7m^H^H^H^H^H^H^H^H^H^H^H^H^H^H^H^H^Hc^H27mgit log --authom32mm32mifttvllcI7m^H^H^H^H^Hu^H^H^H^H^H^H^H27ml7m^H^H^H^H^H27ml7m^H27mgit commit -m "Initial commit"m41m7m^M27mmm
+32m+m32m7m^M27m[master (root-commit) cf3777e] Initial commitm41m7m^M27mmm
+32m+m32m Committer: System Administrator <sysadmin@hpc-csc415-server17.hpc.tcnj.edu>m41m7m^M27mmm
+32m+m32mYour name and email address were configured automatically basedm41m7m^M27mmm
+32m+m32mon your username and hostname. Please check that they are accurate.m41m7m^M27mmm
+32m+m32mYou can suppress this message by setting them explicitly. Run them41m7m^M27mmm
+32m+m32mfollowing command and follow the instructions in your editor to editm41m7m^M27mmm
+32m+m32myour configuration file:m41m7m^M27mmm
+32m+m41m7m^M27mmm
+K?1l0;sysadmin@hpc-csc415-server17:~/vm-csc415/exercise5?2004h(base) [sysadmin@hpc-csc415-server17 exercise5]$
+0;sysadmin@hpc-csc415-server17:~/vm-csc415/exercise5?2004h(base) [sysadmin@hpc-csc415-server17 exercise5]$ git5PcgKKclearKirst_file.txt third_file.txt
+H2J3J0;sysadmin@hpc-csc415-server17:~/vm-csc415/exercise5?2004h(base) [sysadmin@hpc-csc415-server17 exercise5]$ git status
+On0branch master
+Changes to be committed:
+  (use "git restore --staged <file>..." to unstage)
+	32mmodified:   first_file.txtm
+
+Changes not staged for commit:
+  (use "git add <file>..." to update what will be committed)
+  (use "git restore <file>..." to discard changes in working directory)
+	31mmodified:   ex5git.txtm
+	31mmodified:   ex5git2.txtm
+	31mmodified:   third_file.txtm
+
+0;sysadmin@hpc-csc415-server17:~/vm-csc415/exercise5?2004h(base) [sysadmin@hpc-csc415-server17 exercise5]$ git diff --staged
+1mdiff --git a/first_file.txt b/first_file.txtmm
+1mindex 4410ed4..863a746 100644mm
+1m--- a/first_file.txtmm
+1m+++ b/first_file.txtmm
+36m@@ -1 +1 @@mm
+31m-This is my first file.mm
+32m+m32mThis is the first file that I added.mm
+K?1l0;sysadmin@hpc-csc415-server17:~/vm-csc415/exercise5?2004h(base) [sysadmin@hpc-csc415-server17 exercise5]$ git KKdiff --cached
+1mdiff --git a/first_file.txt b/first_file.txtmm
+1mindex 4410ed4..863a746 100644mm
+1m--- a/first_file.txtmm
+1m+++ b/first_file.txtmm
+36m@@ -1 +1 @@mm
+31m-This is my first file.mm
+32m+m32mThis is the first file that I added.mm
+K?1l0;sysadmin@hpc-csc415-server17:~/vm-csc415/exercise5?2004h(base) [sysadmin@hpc-csc415-server17 exercise5]$ guttKKit add thirdK_file.txt
+0;sysadmin@hpc-csc415-server17:~/vm-csc415/exercise5?2004h(base) [sysadmin@hpc-csc415-server17 exercise5]$ git 5P5Pdiffi--stagedtxt
+1mdiff --git a/first_file.txt b/first_file.txtmm
+1mindex 4410ed4..863a746 100644mm
+1m--- a/first_file.txtmm
+1m+++ b/first_file.txtmm
+36m@@ -1 +1 @@mm
+31m-This is my first file.mm
+32m+m32mThis is the first file that I added.mm
+1mdiff --git a/third_file.txt b/third_file.txtmm
+1mindex 87d495b..4c6f8f2 100644mm
+1m--- a/third_file.txtmm
+1m+++ b/third_file.txtmm
+36m@@ -1 +1 @@mm
+31m-This is the third file.mm
+32m+m32mThis is the third file. Git is really useful.mm
+K?1l0;sysadmin@hpc-csc415-server17:~/vm-csc415/exercise5?2004h(base) [sysadmin@hpc-csc415-server17 exercise5]$ git commit -m "Minor text edits"
+[master 3ff7a6a] Minor text edits
+ Committer: System Administrator <sysadmin@hpc-csc415-server17.hpc.tcnj.edu>
+Your name and email address were configured automatically based
+on your username and hostname. Please check that they are accurate.
+You can suppress this message by setting them explicitly. Run the
+following command and follow the instructions in your editor to edit
+your configuration file:
+
+    git config --global --edit
+
+After doing this, you may fix the identity used for this commit with:
+
+    git commit --amend --reset-author
+
+ 2 files changed, 2 insertions(+), 2 deletions(-)
+0;sysadmin@hpc-csc415-server17:~/vm-csc415/exercise5?2004h(base) [sysadmin@hpc-csc415-server17 exercise5]$ git status
+On0branch master
+Changes not staged for commit:
+  (use "git add <file>..." to update what will be committed)
+  (use "git restore <file>..." to discard changes in working directory)
+	31mmodified:   ex5git.txtm
+	31mmodified:   ex5git2.txtm
+
+no changes added to commit (use "git add" and/or "git commit -a")
+0;sysadmin@hpc-csc415-server17:~/vm-csc415/exercise5?2004h(base) [sysadmin@hpc-csc415-server17 exercise5]$ git status
+On0branch master
+Changes not staged for commit:
+  (use "git add <file>..." to update what will be committed)
+  (use "git restore <file>..." to discard changes in working directory)
+	31mmodified:   ex5git.txtm
+	31mmodified:   ex5git2.txtm
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+	31mfile_to_delete1.txtm
+	31mfile_to_delete2.txtm
+
+no changes added to commit (use "git add" and/or "git commit -a")
+0;sysadmin@hpc-csc415-server17:~/vm-csc415/exercise5?2004h(base) [sysadmin@hpc-csc415-server17 exercise5]$ add Kfile_to_delKete1.txt flKile_to_delete2.txt
+bash:ladd: command not found
+0;sysadmin@hpc-csc415-server17:~/vm-csc415/exercise5?2004h(base) [sysadmin@hpc-csc415-server17 exercise5]$ 1@g1@i1@t1@_delete1.txt file_to_delete2.txt
+0;sysadmin@hpc-csc415-server17:~/vm-csc415/exercise5?2004h(base) [sysadmin@hpc-csc415-server17 exercise5]$ 4PgitCstatusKCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCxt
+On0branch master
+Changes to be committed:
+  (use "git restore --staged <file>..." to unstage)
+	32mnew file:   file_to_delete1.txtm
+	32mnew file:   file_to_delete2.txtm
+
+Changes not staged for commit:
+  (use "git add <file>..." to update what will be committed)
+  (use "git restore <file>..." to discard changes in working directory)
+	31mmodified:   ex5git.txtm
+	31mmodified:   ex5git2.txtm
+
+0;sysadmin@hpc-csc415-server17:~/vm-csc415/exercise5?2004h(base) [sysadmin@hpc-csc415-server17 exercise5]$ git commtKit 0K-m "Add fileKs to delete sooKn"
+[master f606341] Add files to delete soon
+ Committer: System Administrator <sysadmin@hpc-csc415-server17.hpc.tcnj.edu>
+Your name and email address were configured automatically based
+on your username and hostname. Please check that they are accurate.
+You can suppress this message by setting them explicitly. Run the
+following command and follow the instructions in your editor to edit
+your configuration file:
+
+    git config --global --edit
+
+After doing this, you may fix the identity used for this commit with:
+
+    git commit --amend --reset-author
+
+ 2 files changed, 0 insertions(+), 0 deletions(-)
+ create mode 100644 file_to_delete1.txt
+ create mode 100644 file_to_delete2.txt
+0;sysadmin@hpc-csc415-server17:~/vm-csc415/exercise5?2004h(base) [sysadmin@hpc-csc415-server17 exercise5]$ git statusK-m "Add files to delete soon"
+On0branch master
+Changes not staged for commit:
+  (use "git add/rm <file>..." to update what will be committed)
+  (use "git restore <file>..." to discard changes in working directory)
+	31mmodified:   ex5git.txtm
+	31mmodified:   ex5git2.txtm
+	31mdeleted:    file_to_delete1.txtm
+
+no changes added to commit (use "git add" and/or "git commit -a")
+0;sysadmin@hpc-csc415-server17:~/vm-csc415/exercise5?2004h(base) [sysadmin@hpc-csc415-server17 exercise5]$ git Krm file_to_delete1P1@1
+rm0'file_to_delete1.txt'
+0;sysadmin@hpc-csc415-server17:~/vm-csc415/exercise5?2004h(base) [sysadmin@hpc-csc415-server17 exercise5]$ git statusK_to_delete1.txt
+On0branch master
+Changes to be committed:
+  (use "git restore --staged <file>..." to unstage)
+	32mdeleted:    file_to_delete1.txtm
+
+Changes not staged for commit:
+  (use "git add <file>..." to update what will be committed)
+  (use "git restore <file>..." to discard changes in working directory)
+	31mmodified:   ex5git.txtm
+	31mmodified:   ex5git2.txtm
+
+0;sysadmin@hpc-csc415-server17:~/vm-csc415/exercise5?2004h(base) [sysadmin@hpc-csc415-server17 exercise5]$ git commit -m "Delete first file"
+[master 4e117b7] Delete first file
+ Committer: System Administrator <sysadmin@hpc-csc415-server17.hpc.tcnj.edu>
+Your name and email address were configured automatically based
+on your username and hostname. Please check that they are accurate.
+You can suppress this message by setting them explicitly. Run the
+following command and follow the instructions in your editor to edit
+your configuration file:
+
+    git config --global --edit
+
+After doing this, you may fix the identity used for this commit with:
+
+    git commit --amend --reset-author
+
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+ delete mode 100644 file_to_delete1.txt
+0;sysadmin@hpc-csc415-server17:~/vm-csc415/exercise5?2004h(base) [sysadmin@hpc-csc415-server17 exercise5]$ gKit status
+On0branch master
+Changes not staged for commit:
+  (use "git add <file>..." to update what will be committed)
+  (use "git restore <file>..." to discard changes in working directory)
+	31mmodified:   ex5git.txtm
+	31mmodified:   ex5git2.txtm
+
+no changes added to commit (use "git add" and/or "git commit -a")
+0;sysadmin@hpc-csc415-server17:~/vm-csc415/exercise5?2004h(base) [sysadmin@hpc-csc415-server17 exercise5]$ git rm file_toK_delete2.txt
+rm0'file_to_delete2.txt'
+0;sysadmin@hpc-csc415-server17:~/vm-csc415/exercise5?2004h(base) [sysadmin@hpc-csc415-server17 exercise5]$ git status
+On0branch master
+Changes to be committed:
+  (use "git restore --staged <file>..." to unstage)
+	32mdeleted:    file_to_delete2.txtm
+
+Changes not staged for commit:
+  (use "git add <file>..." to update what will be committed)
+  (use "git restore <file>..." to discard changes in working directory)
+	31mmodified:   ex5git.txtm
+	31mmodified:   ex5git2.txtm
+
+0;sysadmin@hpc-csc415-server17:~/vm-csc415/exercise5?2004h(base) [sysadmin@hpc-csc415-server17 exercise5]$ git commit -m "Delete second file"
+[master b4e0b41] Delete second file
+ Committer: System Administrator <sysadmin@hpc-csc415-server17.hpc.tcnj.edu>
+Your name and email address were configured automatically based
+on your username and hostname. Please check that they are accurate.
+You can suppress this message by setting them explicitly. Run the
+following command and follow the instructions in your editor to edit
+your configuration file:
+
+    git config --global --edit
+
+After doing this, you may fix the identity used for this commit with:
+
+    git commit --amend --reset-author
+
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+ delete mode 100644 file_to_delete2.txt
+0;sysadmin@hpc-csc415-server17:~/vm-csc415/exercise5?2004h(base) [sysadmin@hpc-csc415-server17 exercise5]$ git stauKtus
+On0branch master
+Changes not staged for commit:
+  (use "git add <file>..." to update what will be committed)
+  (use "git restore <file>..." to discard changes in working directory)
+	31mmodified:   ex5git.txtm
+	31mmodified:   ex5git2.txtm
+
+no changes added to commit (use "git add" and/or "git commit -a")
+0;sysadmin@hpc-csc415-server17:~/vm-csc415/exercise5?2004h(base) [sysadmin@hpc-csc415-server17 exercise5]$ git statusK-m "Delete second file"
+On0branch master
+Changes not staged for commit:
+  (use "git add/rm <file>..." to update what will be committed)
+  (use "git restore <file>..." to discard changes in working directory)
+	31mmodified:   ex5git.txtm
+	31mmodified:   ex5git2.txtm
+	31mdeleted:    first_file.txtm
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+	31mprimary_file.txtm
+
+no changes added to commit (use "git add" and/or "git commit -a")
+0;sysadmin@hpc-csc415-server17:~/vm-csc415/exercise5?2004h(base) [sysadmin@hpc-csc415-server17 exercise5]$ add pKgit add primary_file
+fatal: pathspec 'primary_file' did not match any files
+0;sysadmin@hpc-csc415-server17:~/vm-csc415/exercise5?2004h(base) [sysadmin@hpc-csc415-server17 exercise5]$ git add primary_file.txt
+0;sysadmin@hpc-csc415-server17:~/vm-csc415/exercise5?2004h(base) [sysadmin@hpc-csc415-server17 exercise5]$ git a10Psrmtfile_to_delete1111111111111P1@r1@s1@t1@_1@f1@i1@l1@e
+rm0'first_file.txt'
+0;sysadmin@hpc-csc415-server17:~/vm-csc415/exercise5?2004h(base) [sysadmin@hpc-csc415-server17 exercise5]$ git a10Pstatusy_fileKtxt
+On0branch master
+Changes to be committed:
+  (use "git restore --staged <file>..." to unstage)
+	32mrenamed:    first_file.txt -> primary_file.txtm
+
+Changes not staged for commit:
+  (use "git add <file>..." to update what will be committed)
+  (use "git restore <file>..." to discard changes in working directory)
+	31mmodified:   ex5git.txtm
+	31mmodified:   ex5git2.txtm
+
+0;sysadmin@hpc-csc415-server17:~/vm-csc415/exercise5?2004h(base) [sysadmin@hpc-csc415-server17 exercise5]$ git mv second_file.txt secondary_file.txt
+0;sysadmin@hpc-csc415-server17:~/vm-csc415/exercise5?2004h(base) [sysadmin@hpc-csc415-server17 exercise5]$ git status
+On0branch master
+Changes to be committed:
+  (use "git restore --staged <file>..." to unstage)
+	32mrenamed:    first_file.txt -> primary_file.txtm
+	32mrenamed:    second_file.txt -> secondary_file.txtm
+
+Changes not staged for commit:
+  (use "git add <file>..." to update what will be committed)
+  (use "git restore <file>..." to discard changes in working directory)
+	31mmodified:   ex5git.txtm
+	31mmodified:   ex5git2.txtm
+
+0;sysadmin@hpc-csc415-server17:~/vm-csc415/exercise5?2004h(base) [sysadmin@hpc-csc415-server17 exercise5]$ cdKmkdir first_folder
+0;sysadmin@hpc-csc415-server17:~/vm-csc415/exercise5?2004h(base) [sysadmin@hpc-csc415-server17 exercise5]$ 8Pgit statusfolder
+On0branch master
+Changes to be committed:
+  (use "git restore --staged <file>..." to unstage)
+	32mrenamed:    first_file.txt -> primary_file.txtm
+	32mrenamed:    second_file.txt -> secondary_file.txtm
+
+Changes not staged for commit:
+  (use "git add/rm <file>..." to update what will be committed)
+  (use "git restore <file>..." to discard changes in working directory)
+	31mmodified:   ex5git.txtm
+	31mmodified:   ex5git2.txtm
+	31mdeleted:    third_file.txtm
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+	31mfirst_folder/m
+
+0;sysadmin@hpc-csc415-server17:~/vm-csc415/exercise5?2004h(base) [sysadmin@hpc-csc415-server17 exercise5]$ git statuKs
+On0branch master
+Changes to be committed:
+  (use "git restore --staged <file>..." to unstage)
+	32mrenamed:    first_file.txt -> primary_file.txtm
+	32mrenamed:    second_file.txt -> secondary_file.txtm
+
+Changes not staged for commit:
+  (use "git add/rm <file>..." to update what will be committed)
+  (use "git restore <file>..." to discard changes in working directory)
+	31mmodified:   ex5git.txtm
+	31mmodified:   ex5git2.txtm
+	31mdeleted:    third_file.txtm
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+	31mfirst_folder/m
+
+0;sysadmin@hpc-csc415-server17:~/vm-csc415/exercise5?2004h(base) [sysadmin@hpc-csc415-server17 exercise5]$ 8P8PKKgittmvusecondary_file.txt Kfirst_folder
+0;sysadmin@hpc-csc415-server17:~/vm-csc415/exercise5?2004h(base) [sysadmin@hpc-csc415-server17 exercise5]$ Kgitmmvssecondary_file.txtffirst_folder/secondary_file.txt
+fatal: bad source, source=secondary_file.txt, destination=first_folder/secondary_file.txt
+0;sysadmin@hpc-csc415-server17:~/vm-csc415/exercise5?2004h(base) [sysadmin@hpc-csc415-server17 exercise5]$ gi8Pgitastatusfoldere.txt first_folderKsecondary_file.txt
+On0branch master
+Changes to be committed:
+  (use "git restore --staged <file>..." to unstage)
+	32mrenamed:    second_file.txt -> first_folder/secondary_file.txtm
+	32mrenamed:    first_file.txt -> primary_file.txtm
+
+Changes not staged for commit:
+  (use "git add/rm <file>..." to update what will be committed)
+  (use "git restore <file>..." to discard changes in working directory)
+	31mmodified:   ex5git.txtm
+	31mmodified:   ex5git2.txtm
+	31mdeleted:    third_file.txtm
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+	31mfirst_folder/exercise5m
+
+0;sysadmin@hpc-csc415-server17:~/vm-csc415/exercise5?2004h(base) [sysadmin@hpc-csc415-server17 exercise5]$ git8Pgitasmvtsecondary_file.txtffirst_folder/secondary_file.txKtjKhird_file.xKtcKxt Kfirst_folder/third_file.txt
+0;sysadmin@hpc-csc415-server17:~/vm-csc415/exercise5?2004h(base) [sysadmin@hpc-csc415-server17 exercise5]$ git sstatusKndary_file.txttfirst_folder/secondary_file.txt
+On0branch master
+Changes to be committed:
+  (use "git restore --staged <file>..." to unstage)
+	32mrenamed:    second_file.txt -> first_folder/secondary_file.txtm
+	32mrenamed:    third_file.txt -> first_folder/third_file.txtm
+	32mrenamed:    first_file.txt -> primary_file.txtm
+
+Changes not staged for commit:
+  (use "git add <file>..." to update what will be committed)
+  (use "git restore <file>..." to discard changes in working directory)
+	31mmodified:   ex5git.txtm
+	31mmodified:   ex5git2.txtm
+	31mmodified:   first_folder/third_file.txtm
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+	31mfirst_folder/exercise5m
+
+0;sysadmin@hpc-csc415-server17:~/vm-csc415/exercise5?2004h(base) [sysadmin@hpc-csc415-server17 exercise5]$ git commit -m "reorganizeKd file names
+CCKgitKcommitr-mf"reorganizedtfilednamesird_file.txt
+?2004h> gKgit commit -m "reorganized file names
+ACCCCCCstatusK
+KACCCCCCcommit -m "reorganized file names
+A
+error: pathspec 'file' did not match any file(s) known to git
+error: pathspec 'names' did not match any file(s) known to git
+0;sysadmin@hpc-csc415-server17:~/vm-csc415/exercise5?2004h(base) [sysadmin@hpc-csc415-server17 exercise5]$ git commit -m "reorganized file names
+
+git commit -m "reorganized file names"
+?2004h> git commit -m "reorganized file names
+
+CCCCCCstatusK "reorganized file namesKAA
+K
+?2004h?2004lK^C?2004lile.txtifirst_folderKsecondary_file.txt
+0;sysadmin@hpc-csc415-server17:~/vm-csc415/exercise5?2004h(base) [sysadmin@hpc-csc415-server17 exercise5]$ git commit -m "reorganized file names
+
+git commit -m "reorganized file namesKAACCCCCCCCCCCCCCCCstatusK
+K
+KAACCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCcommit -m "re

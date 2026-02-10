@@ -1,0 +1,155 @@
+Script started on 2026-02-10 13:43:42-05:00 [TERM="xterm-256color" TTY="/dev/pts/4" COLUMNS="87" LINES="51"]
+]0;sysadmin@hpc-csc415-server17:~/vm-csc415/exercise5[?2004h(base) [sysadmin@hpc-csc415-server17 exercise5]$ diff
+[?2004ldiff: missing operand after 'diff'
+diff: Try 'diff --help' for more information.
+]0;sysadmin@hpc-csc415-server17:~/vm-csc415/exercise5[?2004h(base) [sysadmin@hpc-csc415-server17 exercise5]$ git diff
+[?2004l[?1h=[1mdiff --git a/ex5git2.txt b/ex5git2.txt[m[m
+[1mindex 2fcd161..db917c3 100644[m[m
+[1m--- a/ex5git2.txt[m[m
+[1m+++ b/ex5git2.txt[m[m
+[36m@@ -595,4 +595,28 @@[m [merror: pathspec 'names' did not match any file(s) known to git[m[m
+ [m[m
+ [7m^M[27mgit commit -m "reorganized file namesstatus[m[m
+ [7m^M[27m[m[m
+[31m-[7m^M^H^H^H^H^H^H[27mcommit -m "re[m[m
+\ No newline at end of file[m[m
+[32m+[m[32m[7m^M^H^H^H^H^H^H[27mcommit -m "reorganized file names[m[41m[7m^M[27m[m[m
+[32m+[m[41m[7m^M[27m[m[m
+[32m+[m[32m[7m^M[27mg[7m^M^H^H^H^H^H^H^H^H^H^H[27mfile names"[m[41m[7m^M[27m[m[m
+[32m+[m[32m[7m^M[27m[master 04b938f] reorganized file names[m[41m[7m^M[27m[m[m
+[32m+[m[32m Committer: System Administrator <sysadmin@hpc-csc415-server17.hpc.tcnj.edu>[m[41m[7m^M[27m[m[m
+[32m+[m[32mYour name and email address were configured automatically based[m[41m[7m^M[27m[m[m
+[32m+[m[32mon your username and hostname. Please check that they are accurate.[m[41m[7m^M[27m[m[m
+[32m+[m[32mYou can suppress this message by setting them explicitly. Run the[m[41m[7m^M[27m[m[m
+[32m+[m[32mfollowing command and follow the instructions in your editor to edit[m[41m[7m^M[27m[m[m
+[32m+[m[32myour configuration file:[m[41m[7m^M[27m[m[m
+[32m+[m[41m[7m^M[27m[m[m
+[32m+[m[32m    git config --global --edit[m[41m[7m^M[27m[m[m
+[32m+[m[41m[7m^M[27m[m[m
+[32m+[m[32mAfter doing this, you may fix the identity used for this commit with:[m[41m[7m^M[27m[m[m
+[32m+[m[41m[7m^M[27m[m[m
+[32m+[m[32m    git commit --amend --reset-author[m[41m[7m^M[27m[m[m
+[32m+[m[41m[7m^M[27m[m[m
+[32m+[m[32m 3 files changed, 0 insertions(+), 0 deletions(-)[m[41m[7m^M[27m[m[m
+[32m+[m[32m rename second_file.txt => first_folder/secondary_file.txt (100%)[m[41m[7m^M[27m[m[m
+[32m+[m[32m rename third_file.txt => first_folder/third_file.txt (100%)[m[41m[7m^M[27m[m[m
+[32m+[m[32m rename first_file.txt => primary_file.txt (100%)[m[41m[7m^M[27m[m[m
+[32m+[m[32mysadmin@hpc-csc415-server17:~/vm-csc415/exercise5[7m^G[27m(base) [sysadmin@hpc-csc415-server1[m [32m[m[32m7 exercise5]$ [7m^G^G^G^G^G^G^G^G^G^G^G^G^G^G^G[27m[m[41m[7m^M[27m[m[m
+[32m+[m[32mexit[m[41m[7m^M[27m[m[m
+[32m+[m[m
+[32m+[m[32mScript done on 2026-02-10 12:23:38-05:00 [COMMAND_EXIT_CODE="0"][m[m
+[1mdiff --git a/primary_file.txt b/primary_file.txt[m[m
+[1mindex 863a746..8b13789 100644[m[m
+[1m--- a/primary_file.txt[m[m
+[1m+++ b/primary_file.txt[m[m
+[36m@@ -1 +1 @@[m[m
+[31m-This is the first file that I added.[m[m
+[32m+[m[m
+[K[?1l>]0;sysadmin@hpc-csc415-server17:~/vm-csc415/exercise5[?2004h(base) [sysadmin@hpc-csc415-server17 exercise5]$ git statuss[K
+[?2004lOn branch master
+Changes not staged for commit:
+  (use "git add <file>..." to update what will be committed)
+  (use "git restore <file>..." to discard changes in working directory)
+	[31mmodified:   ex5git2.txt[m
+	[31mmodified:   primary_file.txt[m
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+	[31mclean_ex5git2.txt[m
+	[31mex5git3[m
+
+no changes added to commit (use "git add" and/or "git commit -a")
+]0;sysadmin@hpc-csc415-server17:~/vm-csc415/exercise5[?2004h(base) [sysadmin@hpc-csc415-server17 exercise5]$ git checkout -- primary_file.txt
+[?2004l]0;sysadmin@hpc-csc415-server17:~/vm-csc415/exercise5[?2004h(base) [sysadmin@hpc-csc415-server17 exercise5]$ git checkout -- primary_file.txtstatus[K
+[?2004lOn branch master
+Changes not staged for commit:
+  (use "git add <file>..." to update what will be committed)
+  (use "git restore <file>..." to discard changes in working directory)
+	[31mmodified:   ex5git2.txt[m
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+	[31mclean_ex5git2.txt[m
+	[31mex5git3[m
+
+no changes added to commit (use "git add" and/or "git commit -a")
+]0;sysadmin@hpc-csc415-server17:~/vm-csc415/exercise5[?2004h(base) [sysadmin@hpc-csc415-server17 exercise5]$ git statuscheckout -- primary_file.txtstatus[K[Kgit diff
+[?2004l[?1h=[1mdiff --git a/ex5git2.txt b/ex5git2.txt[m[m
+[1mindex 2fcd161..db917c3 100644[m[m
+[1m--- a/ex5git2.txt[m[m
+[1m+++ b/ex5git2.txt[m[m
+[36m@@ -595,4 +595,28 @@[m [merror: pathspec 'names' did not match any file(s) known to git[m[m
+ [m[m
+ [7m^M[27mgit commit -m "reorganized file namesstatus[m[m
+ [7m^M[27m[m[m
+[31m-[7m^M^H^H^H^H^H^H[27mcommit -m "re[m[m
+\ No newline at end of file[m[m
+[32m+[m[32m[7m^M^H^H^H^H^H^H[27mcommit -m "reorganized file names[m[41m[7m^M[27m[m[m
+[32m+[m[41m[7m^M[27m[m[m
+[32m+[m[32m[7m^M[27mg[7m^M^H^H^H^H^H^H^H^H^H^H[27mfile names"[m[41m[7m^M[27m[m[m
+[32m+[m[32m[7m^M[27m[master 04b938f] reorganized file names[m[41m[7m^M[27m[m[m
+[32m+[m[32m Committer: System Administrator <sysadmin@hpc-csc415-server17.hpc.tcnj.edu>[m[41m[7m^M[27m[m[m
+[32m+[m[32mYour name and email address were configured automatically based[m[41m[7m^M[27m[m[m
+[32m+[m[32mon your username and hostname. Please check that they are accurate.[m[41m[7m^M[27m[m[m
+[32m+[m[32mYou can suppress this message by setting them explicitly. Run the[m[41m[7m^M[27m[m[m
+[32m+[m[32mfollowing command and follow the instructions in your editor to edit[m[41m[7m^M[27m[m[m
+[32m+[m[32myour configuration file:[m[41m[7m^M[27m[m[m
+[32m+[m[41m[7m^M[27m[m[m
+[32m+[m[32m    git config --global --edit[m[41m[7m^M[27m[m[m
+[32m+[m[41m[7m^M[27m[m[m
+[32m+[m[32mAfter doing this, you may fix the identity used for this commit with:[m[41m[7m^M[27m[m[m
+[32m+[m[41m[7m^M[27m[m[m
+[32m+[m[32m    git commit --amend --reset-author[m[41m[7m^M[27m[m[m
+[32m+[m[41m[7m^M[27m[m[m
+[32m+[m[32m 3 files changed, 0 insertions(+), 0 deletions(-)[m[41m[7m^M[27m[m[m
+[32m+[m[32m rename second_file.txt => first_folder/secondary_file.txt (100%)[m[41m[7m^M[27m[m[m
+[32m+[m[32m rename third_file.txt => first_folder/third_file.txt (100%)[m[41m[7m^M[27m[m[m
+[32m+[m[32m rename first_file.txt => primary_file.txt (100%)[m[41m[7m^M[27m[m[m
+[32m+[m[32mysadmin@hpc-csc415-server17:~/vm-csc415/exercise5[7m^G[27m(base) [sysadmin@hpc-csc415-server1[m [32m[m[32m7 exercise5]$ [7m^G^G^G^G^G^G^G^G^G^G^G^G^G^G^G[27m[m[41m[7m^M[27m[m[m
+[32m+[m[32mexit[m[41m[7m^M[27m[m[m
+[32m+[m[m
+[32m+[m[32mScript done on 2026-02-10 12:23:38-05:00 [COMMAND_EXIT_CODE="0"][m[m
+[K[?1l>]0;sysadmin@hpc-csc415-server17:~/vm-csc415/exercise5[?2004h(base) [sysadmin@hpc-csc415-server17 exercise5]$ git f[Kdiff primary_file
+[?2004lfatal: ambiguous argument 'primary_file': unknown revision or path not in the working tree.
+Use '--' to separate paths from revisions, like this:
+'git <command> [<revision>...] -- [<file>...]'
+]0;sysadmin@hpc-csc415-server17:~/vm-csc415/exercise5[?2004h(base) [sysadmin@hpc-csc415-server17 exercise5]$ git add [ro,[K[K[K[Kprimary_file.txt 
+[?2004l]0;sysadmin@hpc-csc415-server17:~/vm-csc415/exercise5[?2004h(base) [sysadmin@hpc-csc415-server17 exercise5]$ git add primary_file.txt [4Pdiff primary_fileadd primary_file.txt [Kgo[Kit status
+[?2004lOn branch master
+Changes to be committed:
+  (use "git restore --staged <file>..." to unstage)
+	[32mmodified:   primary_file.txt[m
+
+Changes not staged for commit:
+  (use "git add <file>..." to update what will be committed)
+  (use "git restore <file>..." to discard changes in working directory)
+	[31mmodified:   ex5git2.txt[m
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+	[31mclean_ex5git2.txt[m
+	[31mex5git3[m
+
+]0;sysadmin@hpc-csc415-server17:~/vm-csc415/exercise5[?2004h(base) [sysadmin@hpc-csc415-server17 exercise5]$ got reset JEAD[K[K[K[KHEAD primary_file.txt 
+[?2004lbash: got: command not found
+]0;sysadmin@hpc-csc415-server17:~/vm-csc415/exercise5[?2004h(base) [sysadmin@hpc-csc415-server17 exercise5]$ got[K[Kit [K restore[Ke -- stage [Kd primary_file.txt 
+[?2004lerror: pathspec 'staged' did not match any file(s) known to git
+]0;sysadmin@hpc-csc415-server17:~/vm-csc415/exercise5[?2004h(base) [sysadmin@hpc-csc415-server17 exercise5]$ git restore -- staged primary_file.txt [A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Cstaged primary_file.txt  [K[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C
+[?2004l]0;sysadmin@hpc-csc415-server17:~/vm-csc415/exercise5[?2004h(base) [sysadmin@hpc-csc415-server17 exercise5]$ git restore --staged primary_file.txt  [A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C staged primary_file.txt [A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[6Pot reset HEAD primary_file.txt 
+[K[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Cit status[K
+[?2004lOn branch master
+Changes not staged for commit:
+  (use "git add <file>..." to update what will be committed)
+  (use "git restore <file>..." to discard changes in working directory)
+	[31mmodified:   ex5git2.txt[m
+	[31mmodified:   primary_file.txt[m
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+	[31mclean_ex5git2.txt[m
+	[31mex5git3[m
+
+no changes added to commit (use "git add" and/or "git commit -a")
+]0;sysadmin@hpc-csc415-server17:~/vm-csc415/exercise5[?2004h(base) [sysadmin@hpc-csc415-server17 exercise5]$ git commit ==[K[K0-[K[K-- [Kamend "Added random chara cters to[K[K[K[K[K[K[K[K[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[K
+[K[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[Kgit d[Kadd primary_file.txt 
+[?2004l]0;sysadmin@hpc-csc415-server17:~/vm-csc415/exercise5[?2004h(base) [sysadmin@hpc-csc415-server17 exercise5]$ git add primary_file.txt status[Krestore --staged primary_file.txt  [A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[
